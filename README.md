@@ -66,6 +66,8 @@
 
 | Project | Description | Tech Stack | Repository |
 |:--|:--|:--|:--:|
+| ⏰ **Ingat Tugas** | Chrome extension that auto-imports LMS deadlines and sends reminders | ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Chrome](https://img.shields.io/badge/Chrome_MV3-4285F4?style=flat-square&logo=googlechrome&logoColor=white) | [View →](https://github.com/Celcouzz/ingat-tugas) |
+| 🔍 **Kaggle Leakage Checker** | Static analysis tool that flags data leakage in ML notebooks | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) | [View →](https://github.com/Celcouzz/kaggle-leakage-checker) |
 | 🌿 **Wonosari Kebun Teh** | Tourism website for the Wonosari tea plantation | ![TS](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) | [View →](https://github.com/Celcouzz/Wonosari-Kebun-Teh) |
 | 🧵 **Forum Batik** | Batik marketplace, cultural education & community forum | ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [View →](https://github.com/Celcouzz/Forum-Batik) |
 | 📚 **Knowledge Base Talenta** | Knowledge base platform built during my internship | ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [View →](https://github.com/Celcouzz/Knowladge-Based-Talenta) |
