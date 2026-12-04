@@ -90,7 +90,7 @@
 
 <p align="center"><sub>Every dot is a day of my GitHub activity, drawn as an IoT sensor node. Commits travel to the IDS gateway while a simulated DDoS gets dropped at the firewall — a nod to my thesis on DDoS detection in IoT networks. Regenerated daily by <a href="./scripts/generate.py">my own script</a>.</sub></p>
 
-<p align="center"><img src="./assets/batik-divider.svg" width="100%" alt="kawung batik divider" /></p>
+<p align="center"><img src="./assets/cat-walk.svg" width="100%" alt="walking cat" /></p>
 
 <!-- ===================== CONNECT ===================== -->
 ## 🤝 Connect With Me
