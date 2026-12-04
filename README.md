@@ -15,7 +15,9 @@
   <img src="https://img.shields.io/github/stars/Celcouzz?label=STARS&style=for-the-badge&color=f59e0b&logo=starship&logoColor=white" />
 </p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<p align="center">
+  <img src="./assets/cat-walk.svg" width="100%" alt="walking cat" />
+</p>
 
 <!-- ===================== ABOUT ===================== -->
 ## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> About Me
@@ -115,6 +117,11 @@
 
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="./assets/cat-sleep.svg" width="260" alt="sleeping cat" /><br/>
+  <sub><i>Thanks for stopping by! The cat is napping, but the code never sleeps.</i></sub>
 </p>
 
 <!-- ===================== FOOTER ===================== -->
