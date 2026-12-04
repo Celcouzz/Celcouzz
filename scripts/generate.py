@@ -52,6 +52,85 @@ def stats(user):
                 updated=dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"))
 
 
+CAT_STYLE = """
+  .mc-tail{transform-box:fill-box;transform-origin:0% 100%;animation:mcwag 1.4s ease-in-out infinite}
+  .mc-blink{transform-box:fill-box;transform-origin:center;animation:mcbl 5s infinite}
+  .mc-breathe{transform-box:fill-box;transform-origin:50% 100%;animation:mcbr 3s ease-in-out infinite}
+  .mc-peek{animation:mcpk 6s ease-in-out infinite}
+  .mc-look{animation:mclk 4s ease-in-out infinite}
+  .mc-swat{transform-box:fill-box;transform-origin:0% 100%;animation:mcsw .9s ease-in-out infinite}
+  .mc-z{opacity:0;animation:mcz 3s ease-out infinite}
+  @keyframes mcwag{0%,100%{transform:rotate(-14deg)}50%{transform:rotate(16deg)}}
+  @keyframes mcbl{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+  @keyframes mcbr{0%,100%{transform:scale(1)}50%{transform:scale(1.04,1.08)}}
+  @keyframes mcpk{0%,15%,85%,100%{transform:translateY(22px)}30%,70%{transform:translateY(0)}}
+  @keyframes mclk{0%,40%{transform:translateX(0)}50%,90%{transform:translateX(2px)}}
+  @keyframes mcsw{0%,60%,100%{transform:rotate(0)}75%{transform:rotate(-40deg)}}
+  @keyframes mcz{0%{opacity:0;transform:translate(0,0)}20%{opacity:1}100%{opacity:0;transform:translate(10px,-22px)}}
+"""
+
+CATS = {  # body, shade, eye
+    "purple": ("#4c4580", "#5b5394", "#facc15"),
+    "orange": ("#f97316", "#fdba74", "#22c55e"),
+    "white": ("#e5e7eb", "#f9fafb", "#38bdf8"),
+    "black": ("#18181b", "#3f3f46", "#facc15"),
+    "grey": ("#6b7280", "#9ca3af", "#a3e635"),
+}
+
+
+def _ears(c, x1, x2, y, k=1):
+    b = CATS[c][0]
+    return (f'<path d="M{x1-7*k},{y} L{x1-5*k},{y-12*k} L{x1+3*k},{y-3*k} Z" fill="{b}"/>'
+            f'<path d="M{x2+7*k},{y} L{x2+5*k},{y-12*k} L{x2-3*k},{y-3*k} Z" fill="{b}"/>'
+            f'<path d="M{x1-5*k},{y-2*k} L{x1-4.5*k},{y-8*k} L{x1},{y-3*k} Z" fill="#f9a8d4"/>'
+            f'<path d="M{x2+5*k},{y-2*k} L{x2+4.5*k},{y-8*k} L{x2},{y-3*k} Z" fill="#f9a8d4"/>')
+
+
+def mini_cat(x, y, color="orange", pose="sit", k=1.0):
+    """Small animated cat. (x, y) = bottom-centre."""
+    b, sh, eye = CATS[color]
+    t = f'<g transform="translate({x},{y}) scale({k})">'
+    if pose == "sit":
+        t += (f'<path class="mc-tail" d="M10,-2 C24,-2 26,-18 18,-24" fill="none" stroke="{b}" stroke-width="4" stroke-linecap="round"/>'
+              f'<ellipse cx="0" cy="-11" rx="11" ry="11" fill="{b}"/><ellipse cx="0" cy="-7" rx="6" ry="6" fill="{sh}"/>'
+              + _ears(color, -5, 5, -26) +
+              f'<circle cx="0" cy="-27" r="9" fill="{b}"/>'
+              f'<g class="mc-blink"><circle cx="-3.5" cy="-28" r="1.8" fill="{eye}"/><circle cx="3.5" cy="-28" r="1.8" fill="{eye}"/>'
+              f'<circle cx="-3.3" cy="-28" r=".8" fill="#111"/><circle cx="3.7" cy="-28" r=".8" fill="#111"/></g>'
+              f'<path d="M-1,-24.5 h2 l-1,1.2z" fill="#f9a8d4"/>'
+              f'<ellipse cx="-4" cy="0" rx="3.5" ry="2" fill="{sh}"/><ellipse cx="4" cy="0" rx="3.5" ry="2" fill="{sh}"/>')
+    elif pose == "loaf":
+        t += (f'<g class="mc-breathe"><path d="M14,-2 C22,-2 22,-10 16,-10" fill="none" stroke="{b}" stroke-width="4" stroke-linecap="round"/>'
+              f'<ellipse cx="2" cy="-8" rx="15" ry="8" fill="{b}"/>'
+              + _ears(color, -12, -4, -15, .8) +
+              f'<circle cx="-8" cy="-11" r="7" fill="{b}"/>'
+              f'<path d="M-12,-11 q1.5,1.5 3,0 M-7,-11 q1.5,1.5 3,0" fill="none" stroke="{sh}" stroke-width="1" stroke-linecap="round"/></g>'
+              f'<text class="mc-z" x="-6" y="-20" font-family="monospace" font-size="8" font-weight="700" fill="#c4b5fd">z</text>')
+    elif pose == "back":
+        t += (f'<path class="mc-tail" d="M6,-1 C20,0 22,-6 16,-12" fill="none" stroke="{b}" stroke-width="3.5" stroke-linecap="round"/>'
+              f'<ellipse cx="0" cy="-10" rx="10" ry="10" fill="{b}"/>'
+              + _ears(color, -4, 4, -24, .9) +
+              f'<circle cx="0" cy="-24" r="8" fill="{b}"/>')
+    elif pose == "peek":
+        t += (f'<g class="mc-peek">'
+              + _ears(color, -6, 6, -16) +
+              f'<ellipse cx="0" cy="-8" rx="13" ry="11" fill="{b}"/>'
+              f'<g class="mc-look"><g class="mc-blink"><ellipse cx="-4.5" cy="-10" rx="2.6" ry="3" fill="{eye}"/><ellipse cx="4.5" cy="-10" rx="2.6" ry="3" fill="{eye}"/>'
+              f'<ellipse cx="-4.2" cy="-10" rx="1" ry="2.2" fill="#111"/><ellipse cx="4.8" cy="-10" rx="1" ry="2.2" fill="#111"/></g></g>'
+              f'<path d="M-1,-5.5 h2 l-1,1.2z" fill="#f9a8d4"/>'
+              f'<ellipse cx="-9" cy="2" rx="4.5" ry="3" fill="{sh}"/><ellipse cx="9" cy="2" rx="4.5" ry="3" fill="{sh}"/></g>')
+    elif pose == "swat":
+        t += (f'<path class="mc-tail" d="M10,-2 C24,-2 26,-18 18,-24" fill="none" stroke="{b}" stroke-width="4" stroke-linecap="round"/>'
+              f'<ellipse cx="0" cy="-11" rx="11" ry="11" fill="{b}"/>'
+              + _ears(color, -5, 5, -26) +
+              f'<circle cx="0" cy="-27" r="9" fill="{b}"/>'
+              f'<path d="M-6,-28 l4,1.5 M6,-28 l-4,1.5" stroke="{eye}" stroke-width="1.6" stroke-linecap="round"/>'
+              f'<path d="M-2,-23 q2,-2 4,0" fill="none" stroke="#f9a8d4" stroke-width="1"/>'
+              f'<g class="mc-swat"><path d="M-8,-12 L-20,-22" stroke="{b}" stroke-width="5" stroke-linecap="round"/><circle cx="-20" cy="-22" r="3" fill="{sh}"/></g>'
+              f'<ellipse cx="4" cy="0" rx="3.5" ry="2" fill="{sh}"/>')
+    return t + "</g>"
+
+
 def batik_corners(W, H, size=170):
     """Kawung batik motif fading out from each corner, plus gold corner ornaments."""
     g = ['<defs>'
@@ -104,7 +183,7 @@ def network_svg(s):
   @keyframes log{0%{opacity:0}3%{opacity:1}92%{opacity:1}100%{opacity:0}}
   @keyframes hit{0%{opacity:1}100%{opacity:0}}
   @keyframes scan{0%{transform:translateX(0)}100%{transform:translateX(540px)}}
-</style>""",
+"""+CAT_STYLE+"""</style>""",
          '<defs><pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#7c3aed" stroke-opacity=".07"/></pattern>'
          '<linearGradient id="scan" x1="0" x2="1"><stop offset="0" stop-color="#a78bfa" stop-opacity="0"/><stop offset="1" stop-color="#a78bfa" stop-opacity=".35"/></linearGradient>'
          '<linearGradient id="fw" y1="0" y2="1"><stop offset="0" stop-color="#ef4444" stop-opacity="0"/><stop offset=".5" stop-color="#f87171"/><stop offset="1" stop-color="#ef4444" stop-opacity="0"/></linearGradient></defs>',
@@ -162,6 +241,10 @@ def network_svg(s):
     o.append(f'<path d="M{gx},{gy-28} L{gx+22},{gy-18} L{gx+22},{gy+2} Q{gx+22},{gy+22} {gx},{gy+32} Q{gx-22},{gy+22} {gx-22},{gy+2} L{gx-22},{gy-18} Z" fill="#1e1b3a" stroke="#a78bfa" stroke-width="2"/>')
     o.append(f'<text x="{gx}" y="{gy+5}" {MONO} font-size="11" font-weight="700" fill="#e9d5ff" text-anchor="middle">IDS</text>')
     o.append(f'<text x="{gx}" y="{gy+52}" {MONO} font-size="10" fill="#a78bfa" text-anchor="middle">gateway</text>')
+    o.append(mini_cat(gx, gy - 28, "grey", "sit", .9))           # guard cat on the shield
+    o.append(mini_cat(fw + 40, H - 22, "orange", "swat", .9))     # swats DDoS packets
+    o.append(mini_cat(ox + 168, 336, "white", "loaf", .9))        # napping next to the botnet
+    o.append(f'<text x="{gx}" y="{gy-62}" {MONO} font-size="8" fill="#9ca3af" text-anchor="middle">sec-cat on duty</text>')
     # log panel
     lx, ly = 700, 58
     o.append(f'<rect x="{lx-8}" y="{ly-12}" width="{W-lx-12}" height="250" rx="8" fill="#000" fill-opacity=".35" stroke="#7c3aed" stroke-opacity=".3"/>')
@@ -217,7 +300,7 @@ def cat_lab_svg(s):
   @keyframes led{0%,100%{opacity:1}50%{opacity:.55}}
   @keyframes code{0%{transform:translateY(0)}100%{transform:translateY(-48px)}}
   @keyframes cur{0%{opacity:1}50%{opacity:0}}
-</style>""",
+"""+CAT_STYLE+"""</style>""",
          f'<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="14" fill="#100e22" stroke="#7c3aed" stroke-opacity=".5"/>',
          batik_corners(W, H, 130),
          # window with night sky
@@ -227,6 +310,7 @@ def cat_lab_svg(s):
          '<circle class="tw" cx="62" cy="46" r="1.6" fill="#e9d5ff"/><circle class="tw tw2" cx="98" cy="60" r="1.4" fill="#e9d5ff"/><circle class="tw tw3" cx="150" cy="108" r="1.6" fill="#e9d5ff"/><circle class="tw tw2" cx="70" cy="114" r="1.2" fill="#e9d5ff"/>',
          '<path d="M40 136 L70 112 L95 124 L130 100 L165 120 L210 104 L210 136 Z" fill="#1e1b3a"/>',
          f'<text x="125" y="156" {MONO} font-size="10" fill="#6b7280" text-anchor="middle">Malang, ID 🌙</text>',
+         mini_cat(92, 136, "white", "back", .85),
          # desk
          '<rect x="0" y="196" width="900" height="54" fill="#1a1733"/><rect x="0" y="194" width="900" height="4" fill="#4c4580"/>']
     # laptop with scrolling code
@@ -293,6 +377,9 @@ def cat_lab_svg(s):
     o.append(f'<g transform="translate(250,40)"><rect x="0" y="0" width="200" height="34" rx="10" fill="#1e1b3a" stroke="#a78bfa" stroke-opacity=".6"/>'
              f'<path d="M150 34 L162 46 L166 34 Z" fill="#1e1b3a"/>'
              f'<text x="100" y="21" {MONO} font-size="11" fill="#e9d5ff" text-anchor="middle">{html.escape(bubble)}</text></g>')
+    o.append(mini_cat(840, 40, "orange", "loaf", 1.1))     # napping on the LCD
+    o.append(mini_cat(250, 196, "grey", "sit", 1.0))       # waiting next to the laptop
+    o.append(mini_cat(140, H, "black", "peek", 1.1))       # peeking from under the desk
     o.append(f'<text x="{W-16}" y="{H-12}" {MONO} font-size="9" fill="#6b7280" text-anchor="end">LEDs = last 7 days of commits · auto-updated daily</text>')
     o.append('</svg>')
     return "\n".join(o)
