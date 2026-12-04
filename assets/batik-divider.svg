@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 34" width="900" height="34">
+<style>.sh{animation:sh 5s linear infinite}@keyframes sh{0%{transform:translateX(-200px)}100%{transform:translateX(1100px)}}.k{transform-box:fill-box;transform-origin:center;animation:sp 8s ease-in-out infinite}@keyframes sp{0%,100%{opacity:.75}50%{opacity:1}}</style>
+<defs><linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".12" stop-color="#fff"/><stop offset=".88" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><mask id="m"><rect width="900" height="34" fill="url(#fade)"/></mask><linearGradient id="gold" x1="0" x2="1"><stop offset="0" stop-color="#facc15" stop-opacity="0"/><stop offset=".5" stop-color="#fde68a" stop-opacity=".9"/><stop offset="1" stop-color="#facc15" stop-opacity="0"/></linearGradient><g id="kw"><ellipse cx="0" cy="-7" rx="4.2" ry="7" fill="#6d28d9" stroke="#c4b5fd" stroke-width=".8"/><ellipse cx="0" cy="7" rx="4.2" ry="7" fill="#6d28d9" stroke="#c4b5fd" stroke-width=".8"/><ellipse cx="-7" cy="0" rx="7" ry="4.2" fill="#4c1d95" stroke="#c4b5fd" stroke-width=".8"/><ellipse cx="7" cy="0" rx="7" ry="4.2" fill="#4c1d95" stroke="#c4b5fd" stroke-width=".8"/><circle r="1.8" fill="#facc15"/></g><clipPath id="c"><rect width="900" height="34"/></clipPath></defs>
+<g mask="url(#m)" clip-path="url(#c)">
+<line x1="0" y1="3" x2="900" y2="3" stroke="#7c3aed" stroke-opacity=".6"/><line x1="0" y1="31" x2="900" y2="31" stroke="#7c3aed" stroke-opacity=".6"/>
+<g class="k">
+<use href="#kw" x="15" y="17"/>
+<circle cx="29.5" cy="17" r="1.4" fill="#a78bfa"/>
+<use href="#kw" x="44" y="17"/>
+<circle cx="58.5" cy="17" r="1.4" fill="#a78bfa"/>
+<use href="#kw" x="73" y="17"/>
+<circle cx="87.5" cy="17" r="1.4" fill="#a78bfa"/>
+<use href="#kw" x="102" y="17"/>
+<circle cx="116.5" cy="17" r="1.4" fill="#a78bfa"/>
+<use href="#kw" x="131" y="17"/>
+<circle cx="145.5" cy="17" r="1.4" fill="#a78bfa"/>
+<use href="#kw" x="160" y="17"/>
+<circle cx="174.5" cy="17" r="1.4" fill="#a78bfa"/>
+<use href="#kw" x="189" y="17"/>
+<circle cx="203.5" cy="17" r="1.4" fill="#a78bfa"/>
+<use href="#kw" x="218" y="17"/>
+<circle cx="232.5" cy="17" r="1.4" fill="#a78bfa"/>
+<use href="#kw" x="247" y="17"/>
+<circle cx="261.5" cy="17" r="1.4" fill="#a78bfa"/>
+<use href="#kw" x="276" y="17"/>
+<circle cx="290.5" cy="17" r="1.4" fill="#a78bfa"/>
+<use href="#kw" x="305" y="17"/>
+<circle cx="319.5" cy="17" r="1.4" fill="#a78bfa"/>
+<use href="#kw" x="334" y="17"/>
+<circle cx="348.5" cy="17" r="1.4" fill="#a78bfa"/>
+<use href="#kw" x="363" y="17"/>
+<circle cx="377.5" cy="17" r="1.4" fill="#a78bfa"/>
+<use href="#kw" x="392" y="17"/>
+<circle cx="406.5" cy="17" r="1.4" fill="#a78bfa"/>
+<use href="#kw" x="421" y="17"/>
+<circle cx="435.5" cy="17" r="1.4" fill="#a78bfa"/>
+<use href="#kw" x="450" y="17"/>
+<circle cx="464.5" cy="17" r="1.4" fill="#a78bfa"/>
+<use href="#kw" x="479" y="17"/>
+<circle cx="493.5" cy="17" r="1.4" fill="#a78bfa"/>
+<use href="#kw" x="508" y="17"/>
+<circle cx="522.5" cy="17" r="1.4" fill="#a78bfa"/>
+<use href="#kw" x="537" y="17"/>
+<circle cx="551.5" cy="17" r="1.4" fill="#a78bfa"/>
+<use href="#kw" x="566" y="17"/>
+<circle cx="580.5" cy="17" r="1.4" fill="#a78bfa"/>
+<use href="#kw" x="595" y="17"/>
+<circle cx="609.5" cy="17" r="1.4" fill="#a78bfa"/>
+<use href="#kw" x="624" y="17"/>
+<circle cx="638.5" cy="17" r="1.4" fill="#a78bfa"/>
+<use href="#kw" x="653" y="17"/>
+<circle cx="667.5" cy="17" r="1.4" fill="#a78bfa"/>
+<use href="#kw" x="682" y="17"/>
+<circle cx="696.5" cy="17" r="1.4" fill="#a78bfa"/>
+<use href="#kw" x="711" y="17"/>
+<circle cx="725.5" cy="17" r="1.4" fill="#a78bfa"/>
+<use href="#kw" x="740" y="17"/>
+<circle cx="754.5" cy="17" r="1.4" fill="#a78bfa"/>
+<use href="#kw" x="769" y="17"/>
+<circle cx="783.5" cy="17" r="1.4" fill="#a78bfa"/>
+<use href="#kw" x="798" y="17"/>
+<circle cx="812.5" cy="17" r="1.4" fill="#a78bfa"/>
+<use href="#kw" x="827" y="17"/>
+<circle cx="841.5" cy="17" r="1.4" fill="#a78bfa"/>
+<use href="#kw" x="856" y="17"/>
+<circle cx="870.5" cy="17" r="1.4" fill="#a78bfa"/>
+<use href="#kw" x="885" y="17"/>
+</g><rect class="sh" x="0" y="0" width="120" height="34" fill="url(#gold)" style="mix-blend-mode:screen" opacity=".55"/></g></svg>
