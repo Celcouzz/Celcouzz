@@ -20,6 +20,22 @@
   @keyframes cur{0%{opacity:1}50%{opacity:0}}
 </style>
 <rect x=".5" y=".5" width="899" height="249" rx="14" fill="#100e22" stroke="#7c3aed" stroke-opacity=".5"/>
+<defs><pattern id="kawung" width="26" height="26" patternUnits="userSpaceOnUse"><g fill="#6d28d9" stroke="#c4b5fd" stroke-width=".7"><ellipse cx="13" cy="6" rx="3.6" ry="6"/><ellipse cx="13" cy="20" rx="3.6" ry="6"/><ellipse cx="6" cy="13" rx="6" ry="3.6"/><ellipse cx="20" cy="13" rx="6" ry="3.6"/></g><circle cx="13" cy="13" r="1.6" fill="#facc15"/><circle cx="0" cy="0" r="1.2" fill="#a78bfa"/><circle cx="26" cy="0" r="1.2" fill="#a78bfa"/><circle cx="0" cy="26" r="1.2" fill="#a78bfa"/><circle cx="26" cy="26" r="1.2" fill="#a78bfa"/></pattern>
+<radialGradient id="bf0" cx="0%" cy="0%" r="100%" fx="0%" fy="0%"><stop offset="0" stop-color="#fff" stop-opacity=".6"/><stop offset=".5" stop-color="#fff" stop-opacity=".2"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><mask id="bm0"><rect x="0" y="0" width="130" height="130" fill="url(#bf0)"/></mask>
+<radialGradient id="bf1" cx="100%" cy="0%" r="100%" fx="100%" fy="0%"><stop offset="0" stop-color="#fff" stop-opacity=".6"/><stop offset=".5" stop-color="#fff" stop-opacity=".2"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><mask id="bm1"><rect x="0" y="0" width="130" height="130" fill="url(#bf1)"/></mask>
+<radialGradient id="bf2" cx="0%" cy="100%" r="100%" fx="0%" fy="100%"><stop offset="0" stop-color="#fff" stop-opacity=".6"/><stop offset=".5" stop-color="#fff" stop-opacity=".2"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><mask id="bm2"><rect x="0" y="0" width="130" height="130" fill="url(#bf2)"/></mask>
+<radialGradient id="bf3" cx="100%" cy="100%" r="100%" fx="100%" fy="100%"><stop offset="0" stop-color="#fff" stop-opacity=".6"/><stop offset=".5" stop-color="#fff" stop-opacity=".2"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><mask id="bm3"><rect x="0" y="0" width="130" height="130" fill="url(#bf3)"/></mask>
+<clipPath id="bclip"><rect x="1" y="1" width="898" height="248" rx="14"/></clipPath></defs>
+<g clip-path="url(#bclip)" class="batik">
+<g transform="translate(0,0)"><rect width="130" height="130" fill="url(#kawung)" mask="url(#bm0)"/></g>
+<g transform="translate(770,0)"><rect width="130" height="130" fill="url(#kawung)" mask="url(#bm1)"/></g>
+<g transform="translate(0,120)"><rect width="130" height="130" fill="url(#kawung)" mask="url(#bm2)"/></g>
+<g transform="translate(770,120)"><rect width="130" height="130" fill="url(#kawung)" mask="url(#bm3)"/></g>
+</g>
+<path d="M5,27 L5,5 L27,5" fill="none" stroke="#facc15" stroke-width="1.6" stroke-opacity=".7"/><path d="M5,1 l4,4 l-4,4 l-4,-4z" fill="#facc15" fill-opacity=".55"/>
+<path d="M895,27 L895,5 L873,5" fill="none" stroke="#facc15" stroke-width="1.6" stroke-opacity=".7"/><path d="M895,1 l4,4 l-4,4 l-4,-4z" fill="#facc15" fill-opacity=".55"/>
+<path d="M5,223 L5,245 L27,245" fill="none" stroke="#facc15" stroke-width="1.6" stroke-opacity=".7"/><path d="M5,241 l4,4 l-4,4 l-4,-4z" fill="#facc15" fill-opacity=".55"/>
+<path d="M895,223 L895,245 L873,245" fill="none" stroke="#facc15" stroke-width="1.6" stroke-opacity=".7"/><path d="M895,241 l4,4 l-4,4 l-4,-4z" fill="#facc15" fill-opacity=".55"/>
 <rect x="40" y="26" width="170" height="110" rx="6" fill="#0b0a16" stroke="#4c4580" stroke-width="3"/>
 <line x1="125" y1="26" x2="125" y2="136" stroke="#4c4580" stroke-width="3"/><line x1="40" y1="81" x2="210" y2="81" stroke="#4c4580" stroke-width="3"/>
 <circle cx="178" cy="52" r="12" fill="#fde68a"/><circle cx="184" cy="48" r="10" fill="#0b0a16"/>
@@ -71,11 +87,11 @@
 <path d="M92,2 L92,-6 A5 5 0 0 1 102,-6 L102,2 Z" fill="#374151"><title>2026-12-03: 0 commits</title></path>
 <text x="97" y="22" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="9" fill="#374151" text-anchor="middle">T</text>
 <circle cx="114" cy="-4" r="9" fill="#c4b5fd" opacity=".35"/>
-<path class="led" d="M109,2 L109,-6 A5 5 0 0 1 119,-6 L119,2 Z" fill="#c4b5fd"><title>2026-12-04: 16 commits</title></path>
+<path class="led" d="M109,2 L109,-6 A5 5 0 0 1 119,-6 L119,2 Z" fill="#c4b5fd"><title>2026-12-04: 18 commits</title></path>
 <text x="114" y="22" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="9" fill="#374151" text-anchor="middle">F</text>
 </g>
 <path d="M732 140 C 745 140, 745 150, 760 150" fill="none" stroke="#ef4444" stroke-width="2"/><path d="M732 160 C 742 165, 760 172, 766 160" fill="none" stroke="#22c55e" stroke-width="2"/>
-<g transform="translate(640,40)"><rect x="0" y="0" width="240" height="56" rx="6" fill="#14532d" stroke="#22c55e" stroke-opacity=".6"/><text x="12" y="23" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13" fill="#86efac">COMMITS/7D :  16</text><text x="12" y="44" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13" fill="#86efac">CAT STATUS : CODING<tspan class="cur">█</tspan></text></g>
+<g transform="translate(640,40)"><rect x="0" y="0" width="240" height="56" rx="6" fill="#14532d" stroke="#22c55e" stroke-opacity=".6"/><text x="12" y="23" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13" fill="#86efac">COMMITS/7D :  18</text><text x="12" y="44" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13" fill="#86efac">CAT STATUS : CODING<tspan class="cur">█</tspan></text></g>
 <g transform="translate(250,40)"><rect x="0" y="0" width="200" height="34" rx="10" fill="#1e1b3a" stroke="#a78bfa" stroke-opacity=".6"/><path d="M150 34 L162 46 L166 34 Z" fill="#1e1b3a"/><text x="100" y="21" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="11" fill="#e9d5ff" text-anchor="middle">coding with hooman 💻</text></g>
 <text x="884" y="238" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="9" fill="#6b7280" text-anchor="end">LEDs = last 7 days of commits · auto-updated daily</text>
 </svg>
