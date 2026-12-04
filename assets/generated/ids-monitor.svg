@@ -12,6 +12,21 @@
   @keyframes log{0%{opacity:0}3%{opacity:1}92%{opacity:1}100%{opacity:0}}
   @keyframes hit{0%{opacity:1}100%{opacity:0}}
   @keyframes scan{0%{transform:translateX(0)}100%{transform:translateX(540px)}}
+
+  .mc-tail{transform-box:fill-box;transform-origin:0% 100%;animation:mcwag 1.4s ease-in-out infinite}
+  .mc-blink{transform-box:fill-box;transform-origin:center;animation:mcbl 5s infinite}
+  .mc-breathe{transform-box:fill-box;transform-origin:50% 100%;animation:mcbr 3s ease-in-out infinite}
+  .mc-peek{animation:mcpk 6s ease-in-out infinite}
+  .mc-look{animation:mclk 4s ease-in-out infinite}
+  .mc-swat{transform-box:fill-box;transform-origin:0% 100%;animation:mcsw .9s ease-in-out infinite}
+  .mc-z{opacity:0;animation:mcz 3s ease-out infinite}
+  @keyframes mcwag{0%,100%{transform:rotate(-14deg)}50%{transform:rotate(16deg)}}
+  @keyframes mcbl{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+  @keyframes mcbr{0%,100%{transform:scale(1)}50%{transform:scale(1.04,1.08)}}
+  @keyframes mcpk{0%,15%,85%,100%{transform:translateY(22px)}30%,70%{transform:translateY(0)}}
+  @keyframes mclk{0%,40%{transform:translateX(0)}50%,90%{transform:translateX(2px)}}
+  @keyframes mcsw{0%,60%,100%{transform:rotate(0)}75%{transform:rotate(-40deg)}}
+  @keyframes mcz{0%{opacity:0;transform:translate(0,0)}20%{opacity:1}100%{opacity:0;transform:translate(10px,-22px)}}
 </style>
 <defs><pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#7c3aed" stroke-opacity=".07"/></pattern><linearGradient id="scan" x1="0" x2="1"><stop offset="0" stop-color="#a78bfa" stop-opacity="0"/><stop offset="1" stop-color="#a78bfa" stop-opacity=".35"/></linearGradient><linearGradient id="fw" y1="0" y2="1"><stop offset="0" stop-color="#ef4444" stop-opacity="0"/><stop offset=".5" stop-color="#f87171"/><stop offset="1" stop-color="#ef4444" stop-opacity="0"/></linearGradient></defs>
 <rect x=".5" y=".5" width="899" height="379" rx="14" fill="#0b0a16" stroke="#7c3aed" stroke-opacity=".5"/>
@@ -34,7 +49,7 @@
 <path d="M895,353 L895,375 L873,375" fill="none" stroke="#facc15" stroke-width="1.6" stroke-opacity=".7"/><path d="M895,371 l4,4 l-4,4 l-4,-4z" fill="#facc15" fill-opacity=".55"/>
 <circle cx="22" cy="20" r="5" fill="#ef4444"/><circle cx="38" cy="20" r="5" fill="#f59e0b"/><circle cx="54" cy="20" r="5" fill="#22c55e"/>
 <text x="72" y="24" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="12" fill="#a78bfa">celcouzz-ids@malang:~$ <tspan fill="#e9d5ff">./monitor --mesh github.com/Celcouzz</tspan><tspan class="blink" fill="#e9d5ff">▋</tspan></text>
-<text x="880" y="24" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10" fill="#6b7280" text-anchor="end">LIVE · 2026-12-04 14:04 UTC</text>
+<text x="880" y="24" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10" fill="#6b7280" text-anchor="end">LIVE · 2026-12-04 14:07 UTC</text>
 <line x1="0" y1="38" x2="900" y2="38" stroke="#7c3aed" stroke-opacity=".35"/>
 <text x="26" y="60" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="11" fill="#c4b5fd">▸ IoT SENSOR MESH <tspan fill="#6b7280">· 1 node = 1 day · glow = commits</tspan></text>
 <circle cx="30" cy="78" r="2.2" fill="#1e1b3a"><title>2025-11-30: 0</title></circle>
@@ -406,7 +421,7 @@
 <circle cx="550" cy="98" r="2.2" fill="#1e1b3a"><title>2026-12-01: 0</title></circle>
 <circle cx="550" cy="108" r="2.2" fill="#1e1b3a"><title>2026-12-02: 0</title></circle>
 <circle cx="550" cy="118" r="2.2" fill="#1e1b3a"><title>2026-12-03: 0</title></circle>
-<circle class="pulse" cx="550" cy="128" r="3.2" fill="#c4b5fd"><title>2026-12-04: 18</title></circle>
+<circle class="pulse" cx="550" cy="128" r="3.2" fill="#c4b5fd"><title>2026-12-04: 19</title></circle>
 <rect class="scan" x="6" y="72" width="20" height="72" fill="url(#scan)"/>
 <path d="M400,128 Q527.5,68 655,182" fill="none" stroke="#8b5cf6" stroke-opacity=".12"/>
 <circle r="2.6" fill="#e9d5ff"><animateMotion dur="2.2s" begin="0.00s" repeatCount="indefinite" path="M400,128 Q527.5,68 655,182"/></circle>
@@ -469,11 +484,15 @@
 <path d="M655,154 L677,164 L677,184 Q677,204 655,214 Q633,204 633,184 L633,164 Z" fill="#1e1b3a" stroke="#a78bfa" stroke-width="2"/>
 <text x="655" y="187" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="11" font-weight="700" fill="#e9d5ff" text-anchor="middle">IDS</text>
 <text x="655" y="234" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10" fill="#a78bfa" text-anchor="middle">gateway</text>
+<g transform="translate(655,154) scale(0.9)"><path class="mc-tail" d="M10,-2 C24,-2 26,-18 18,-24" fill="none" stroke="#6b7280" stroke-width="4" stroke-linecap="round"/><ellipse cx="0" cy="-11" rx="11" ry="11" fill="#6b7280"/><ellipse cx="0" cy="-7" rx="6" ry="6" fill="#9ca3af"/><path d="M-12,-26 L-10,-38 L-2,-29 Z" fill="#6b7280"/><path d="M12,-26 L10,-38 L2,-29 Z" fill="#6b7280"/><path d="M-10,-28 L-9.5,-34 L-5,-29 Z" fill="#f9a8d4"/><path d="M10,-28 L9.5,-34 L5,-29 Z" fill="#f9a8d4"/><circle cx="0" cy="-27" r="9" fill="#6b7280"/><g class="mc-blink"><circle cx="-3.5" cy="-28" r="1.8" fill="#a3e635"/><circle cx="3.5" cy="-28" r="1.8" fill="#a3e635"/><circle cx="-3.3" cy="-28" r=".8" fill="#111"/><circle cx="3.7" cy="-28" r=".8" fill="#111"/></g><path d="M-1,-24.5 h2 l-1,1.2z" fill="#f9a8d4"/><ellipse cx="-4" cy="0" rx="3.5" ry="2" fill="#9ca3af"/><ellipse cx="4" cy="0" rx="3.5" ry="2" fill="#9ca3af"/></g>
+<g transform="translate(640,358) scale(0.9)"><path class="mc-tail" d="M10,-2 C24,-2 26,-18 18,-24" fill="none" stroke="#f97316" stroke-width="4" stroke-linecap="round"/><ellipse cx="0" cy="-11" rx="11" ry="11" fill="#f97316"/><path d="M-12,-26 L-10,-38 L-2,-29 Z" fill="#f97316"/><path d="M12,-26 L10,-38 L2,-29 Z" fill="#f97316"/><path d="M-10,-28 L-9.5,-34 L-5,-29 Z" fill="#f9a8d4"/><path d="M10,-28 L9.5,-34 L5,-29 Z" fill="#f9a8d4"/><circle cx="0" cy="-27" r="9" fill="#f97316"/><path d="M-6,-28 l4,1.5 M6,-28 l-4,1.5" stroke="#22c55e" stroke-width="1.6" stroke-linecap="round"/><path d="M-2,-23 q2,-2 4,0" fill="none" stroke="#f9a8d4" stroke-width="1"/><g class="mc-swat"><path d="M-8,-12 L-20,-22" stroke="#f97316" stroke-width="5" stroke-linecap="round"/><circle cx="-20" cy="-22" r="3" fill="#fdba74"/></g><ellipse cx="4" cy="0" rx="3.5" ry="2" fill="#fdba74"/></g>
+<g transform="translate(194,336) scale(0.9)"><g class="mc-breathe"><path d="M14,-2 C22,-2 22,-10 16,-10" fill="none" stroke="#e5e7eb" stroke-width="4" stroke-linecap="round"/><ellipse cx="2" cy="-8" rx="15" ry="8" fill="#e5e7eb"/><path d="M-17.6,-15 L-16.0,-24.6 L-9.6,-17.4 Z" fill="#e5e7eb"/><path d="M1.6000000000000005,-15 L0.0,-24.6 L-6.4,-17.4 Z" fill="#e5e7eb"/><path d="M-16.0,-16.6 L-15.6,-21.4 L-12,-17.4 Z" fill="#f9a8d4"/><path d="M0.0,-16.6 L-0.3999999999999999,-21.4 L-4,-17.4 Z" fill="#f9a8d4"/><circle cx="-8" cy="-11" r="7" fill="#e5e7eb"/><path d="M-12,-11 q1.5,1.5 3,0 M-7,-11 q1.5,1.5 3,0" fill="none" stroke="#f9fafb" stroke-width="1" stroke-linecap="round"/></g><text class="mc-z" x="-6" y="-20" font-family="monospace" font-size="8" font-weight="700" fill="#c4b5fd">z</text></g>
+<text x="655" y="120" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="8" fill="#9ca3af" text-anchor="middle">sec-cat on duty</text>
 <rect x="692" y="46" width="188" height="250" rx="8" fill="#000" fill-opacity=".35" stroke="#7c3aed" stroke-opacity=".3"/>
 <text class="log" style="animation-delay:0.0s" x="700" y="58" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10.5"><tspan fill="#a78bfa">[INFO]</tspan><tspan fill="#d1d5db"> 370 nodes online</tspan></text>
-<text class="log" style="animation-delay:0.9s" x="700" y="80" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10.5"><tspan fill="#a78bfa">[INFO]</tspan><tspan fill="#d1d5db"> 67 packets / yr</tspan></text>
+<text class="log" style="animation-delay:0.9s" x="700" y="80" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10.5"><tspan fill="#a78bfa">[INFO]</tspan><tspan fill="#d1d5db"> 68 packets / yr</tspan></text>
 <text class="log" style="animation-delay:1.8s" x="700" y="102" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10.5"><tspan fill="#a78bfa">[INFO]</tspan><tspan fill="#d1d5db"> peak 20 @ 08-21</tspan></text>
-<text class="log" style="animation-delay:2.7s" x="700" y="124" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10.5"><tspan fill="#a78bfa">[INFO]</tspan><tspan fill="#d1d5db"> 18 packets / 7d</tspan></text>
+<text class="log" style="animation-delay:2.7s" x="700" y="124" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10.5"><tspan fill="#a78bfa">[INFO]</tspan><tspan fill="#d1d5db"> 19 packets / 7d</tspan></text>
 <text class="log" style="animation-delay:3.6s" x="700" y="146" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10.5"><tspan fill="#f59e0b">[WARN]</tspan><tspan fill="#d1d5db"> SYN flood inbound</tspan></text>
 <text class="log" style="animation-delay:4.5s" x="700" y="168" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10.5"><tspan fill="#f59e0b">[WARN]</tspan><tspan fill="#d1d5db"> rate 9.8k pkt/s</tspan></text>
 <text class="log" style="animation-delay:5.4s" x="700" y="190" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10.5"><tspan fill="#ef4444">[DROP]</tspan><tspan fill="#d1d5db"> 203.0.113.0/24</tspan></text>
@@ -481,7 +500,7 @@
 <text class="log" style="animation-delay:7.2s" x="700" y="234" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10.5"><tspan fill="#22c55e">[ OK ]</tspan><tspan fill="#d1d5db"> legit traffic pass</tspan></text>
 <text class="log" style="animation-delay:8.1s" x="700" y="256" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10.5"><tspan fill="#22c55e">[ OK ]</tspan><tspan fill="#d1d5db"> mesh secure ✓</tspan></text>
 <g font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="9">
-<rect x="692" y="312" width="86" height="18" rx="4" fill="#1e1b3a" stroke="#7c3aed" stroke-opacity=".5"/><text x="698" y="324.5" fill="#9ca3af">TOTAL <tspan fill="#e9d5ff" font-weight="700">67</tspan></text>
+<rect x="692" y="312" width="86" height="18" rx="4" fill="#1e1b3a" stroke="#7c3aed" stroke-opacity=".5"/><text x="698" y="324.5" fill="#9ca3af">TOTAL <tspan fill="#e9d5ff" font-weight="700">68</tspan></text>
 <rect x="784" y="312" width="86" height="18" rx="4" fill="#1e1b3a" stroke="#7c3aed" stroke-opacity=".5"/><text x="790" y="324.5" fill="#9ca3af">ACTIVE <tspan fill="#e9d5ff" font-weight="700">12d</tspan></text>
 <rect x="692" y="334" width="86" height="18" rx="4" fill="#1e1b3a" stroke="#7c3aed" stroke-opacity=".5"/><text x="698" y="346.5" fill="#9ca3af">STREAK <tspan fill="#e9d5ff" font-weight="700">1d</tspan></text>
 <rect x="784" y="334" width="86" height="18" rx="4" fill="#1e1b3a" stroke="#7c3aed" stroke-opacity=".5"/><text x="790" y="346.5" fill="#9ca3af">LONGEST <tspan fill="#e9d5ff" font-weight="700">2d</tspan></text>
