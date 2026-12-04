@@ -52,6 +52,39 @@ def stats(user):
                 updated=dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"))
 
 
+def batik_corners(W, H, size=170):
+    """Kawung batik motif fading out from each corner, plus gold corner ornaments."""
+    g = ['<defs>'
+         '<pattern id="kawung" width="26" height="26" patternUnits="userSpaceOnUse">'
+         '<g fill="#6d28d9" stroke="#c4b5fd" stroke-width=".7">'
+         '<ellipse cx="13" cy="6" rx="3.6" ry="6"/><ellipse cx="13" cy="20" rx="3.6" ry="6"/>'
+         '<ellipse cx="6" cy="13" rx="6" ry="3.6"/><ellipse cx="20" cy="13" rx="6" ry="3.6"/></g>'
+         '<circle cx="13" cy="13" r="1.6" fill="#facc15"/>'
+         '<circle cx="0" cy="0" r="1.2" fill="#a78bfa"/><circle cx="26" cy="0" r="1.2" fill="#a78bfa"/>'
+         '<circle cx="0" cy="26" r="1.2" fill="#a78bfa"/><circle cx="26" cy="26" r="1.2" fill="#a78bfa"/></pattern>']
+    corners = [(0, 0, "0%", "0%"), (W, 0, "100%", "0%"), (0, H, "0%", "100%"), (W, H, "100%", "100%")]
+    for i, (_, _, fx, fy) in enumerate(corners):
+        g.append(f'<radialGradient id="bf{i}" cx="{fx}" cy="{fy}" r="100%" fx="{fx}" fy="{fy}">'
+                 '<stop offset="0" stop-color="#fff" stop-opacity=".6"/><stop offset=".5" stop-color="#fff" stop-opacity=".2"/>'
+                 '<stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>'
+                 f'<mask id="bm{i}"><rect x="0" y="0" width="{size}" height="{size}" fill="url(#bf{i})"/></mask>')
+    g.append(f'<clipPath id="bclip"><rect x="1" y="1" width="{W-2}" height="{H-2}" rx="14"/></clipPath></defs>')
+    g.append('<g clip-path="url(#bclip)" class="batik">')
+    for i, (cx, cy, _, _) in enumerate(corners):
+        x = cx - (size if cx else 0)
+        y = cy - (size if cy else 0)
+        g.append(f'<g transform="translate({x},{y})"><rect width="{size}" height="{size}" fill="url(#kawung)" mask="url(#bm{i})"/></g>')
+    g.append('</g>')
+    # gold corner brackets with small diamond (tumpal-like accent)
+    L = 22
+    for cx, cy in [(5, 5), (W-5, 5), (5, H-5), (W-5, H-5)]:
+        dx = L if cx < W/2 else -L
+        dy = L if cy < H/2 else -L
+        g.append(f'<path d="M{cx},{cy+dy} L{cx},{cy} L{cx+dx},{cy}" fill="none" stroke="#facc15" stroke-width="1.6" stroke-opacity=".7"/>'
+                 f'<path d="M{cx},{cy-4} l4,4 l-4,4 l-4,-4z" fill="#facc15" fill-opacity=".55"/>')
+    return "\n".join(g)
+
+
 def network_svg(s):
     W, H = 900, 380
     ox, oy, step = 26, 74, 10
@@ -77,6 +110,7 @@ def network_svg(s):
          '<linearGradient id="fw" y1="0" y2="1"><stop offset="0" stop-color="#ef4444" stop-opacity="0"/><stop offset=".5" stop-color="#f87171"/><stop offset="1" stop-color="#ef4444" stop-opacity="0"/></linearGradient></defs>',
          f'<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="14" fill="#0b0a16" stroke="#7c3aed" stroke-opacity=".5"/>',
          f'<rect x="1" y="1" width="{W-2}" height="{H-2}" rx="14" fill="url(#g)"/>',
+         batik_corners(W, H),
          # title bar
          '<circle cx="22" cy="20" r="5" fill="#ef4444"/><circle cx="38" cy="20" r="5" fill="#f59e0b"/><circle cx="54" cy="20" r="5" fill="#22c55e"/>',
          f'<text x="72" y="24" {MONO} font-size="12" fill="#a78bfa">celcouzz-ids@malang:~$ <tspan fill="#e9d5ff">./monitor --mesh github.com/{html.escape(LOGIN)}</tspan><tspan class="blink" fill="#e9d5ff">▋</tspan></text>',
@@ -185,6 +219,7 @@ def cat_lab_svg(s):
   @keyframes cur{0%{opacity:1}50%{opacity:0}}
 </style>""",
          f'<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="14" fill="#100e22" stroke="#7c3aed" stroke-opacity=".5"/>',
+         batik_corners(W, H, 130),
          # window with night sky
          '<rect x="40" y="26" width="170" height="110" rx="6" fill="#0b0a16" stroke="#4c4580" stroke-width="3"/>',
          '<line x1="125" y1="26" x2="125" y2="136" stroke="#4c4580" stroke-width="3"/><line x1="40" y1="81" x2="210" y2="81" stroke="#4c4580" stroke-width="3"/>',
