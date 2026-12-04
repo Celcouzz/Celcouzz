@@ -1,0 +1,473 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380">
+<style>
+  .blink{animation:blink 1s steps(2) infinite}
+  .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-in-out infinite}
+  .ring{transform-box:fill-box;transform-origin:center;animation:ring 2.4s ease-out infinite}
+  .log{opacity:0;animation:log 14s linear infinite}
+  .hit{opacity:0;animation:hit 1.2s ease-out infinite}
+  .scan{animation:scan 6s linear infinite}
+  @keyframes blink{0%{opacity:1}50%{opacity:0}}
+  @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.6)}}
+  @keyframes ring{0%{transform:scale(.6);opacity:.9}100%{transform:scale(2.2);opacity:0}}
+  @keyframes log{0%{opacity:0}3%{opacity:1}92%{opacity:1}100%{opacity:0}}
+  @keyframes hit{0%{opacity:1}100%{opacity:0}}
+  @keyframes scan{0%{transform:translateX(0)}100%{transform:translateX(540px)}}
+</style>
+<defs><pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#7c3aed" stroke-opacity=".07"/></pattern><linearGradient id="scan" x1="0" x2="1"><stop offset="0" stop-color="#a78bfa" stop-opacity="0"/><stop offset="1" stop-color="#a78bfa" stop-opacity=".35"/></linearGradient><linearGradient id="fw" y1="0" y2="1"><stop offset="0" stop-color="#ef4444" stop-opacity="0"/><stop offset=".5" stop-color="#f87171"/><stop offset="1" stop-color="#ef4444" stop-opacity="0"/></linearGradient></defs>
+<rect x=".5" y=".5" width="899" height="379" rx="14" fill="#0b0a16" stroke="#7c3aed" stroke-opacity=".5"/>
+<rect x="1" y="1" width="898" height="378" rx="14" fill="url(#g)"/>
+<circle cx="22" cy="20" r="5" fill="#ef4444"/><circle cx="38" cy="20" r="5" fill="#f59e0b"/><circle cx="54" cy="20" r="5" fill="#22c55e"/>
+<text x="72" y="24" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="12" fill="#a78bfa">celcouzz-ids@malang:~$ <tspan fill="#e9d5ff">./monitor --mesh github.com/Celcouzz</tspan><tspan class="blink" fill="#e9d5ff">▋</tspan></text>
+<text x="880" y="24" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10" fill="#6b7280" text-anchor="end">LIVE · 2026-12-04 13:59 UTC</text>
+<line x1="0" y1="38" x2="900" y2="38" stroke="#7c3aed" stroke-opacity=".35"/>
+<text x="26" y="60" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="11" fill="#c4b5fd">▸ IoT SENSOR MESH <tspan fill="#6b7280">· 1 node = 1 day · glow = commits</tspan></text>
+<circle cx="30" cy="78" r="2.2" fill="#1e1b3a"><title>2025-11-30: 0</title></circle>
+<circle cx="30" cy="88" r="2.2" fill="#1e1b3a"><title>2025-12-01: 0</title></circle>
+<circle cx="30" cy="98" r="2.2" fill="#1e1b3a"><title>2025-12-02: 0</title></circle>
+<circle cx="30" cy="108" r="2.2" fill="#1e1b3a"><title>2025-12-03: 0</title></circle>
+<circle cx="30" cy="118" r="2.2" fill="#1e1b3a"><title>2025-12-04: 0</title></circle>
+<circle cx="30" cy="128" r="2.2" fill="#1e1b3a"><title>2025-12-05: 0</title></circle>
+<circle cx="30" cy="138" r="2.2" fill="#1e1b3a"><title>2025-12-06: 0</title></circle>
+<circle cx="40" cy="78" r="2.2" fill="#1e1b3a"><title>2025-12-07: 0</title></circle>
+<circle cx="40" cy="88" r="2.2" fill="#1e1b3a"><title>2025-12-08: 0</title></circle>
+<circle cx="40" cy="98" r="2.2" fill="#1e1b3a"><title>2025-12-09: 0</title></circle>
+<circle cx="40" cy="108" r="2.2" fill="#1e1b3a"><title>2025-12-10: 0</title></circle>
+<circle cx="40" cy="118" r="2.2" fill="#1e1b3a"><title>2025-12-11: 0</title></circle>
+<circle cx="40" cy="128" r="2.2" fill="#1e1b3a"><title>2025-12-12: 0</title></circle>
+<circle cx="40" cy="138" r="2.2" fill="#1e1b3a"><title>2025-12-13: 0</title></circle>
+<circle cx="50" cy="78" r="2.2" fill="#1e1b3a"><title>2025-12-14: 0</title></circle>
+<circle cx="50" cy="88" r="2.2" fill="#1e1b3a"><title>2025-12-15: 0</title></circle>
+<circle cx="50" cy="98" r="2.2" fill="#1e1b3a"><title>2025-12-16: 0</title></circle>
+<circle cx="50" cy="108" r="2.2" fill="#1e1b3a"><title>2025-12-17: 0</title></circle>
+<circle cx="50" cy="118" r="2.2" fill="#1e1b3a"><title>2025-12-18: 0</title></circle>
+<circle cx="50" cy="128" r="2.2" fill="#1e1b3a"><title>2025-12-19: 0</title></circle>
+<circle cx="50" cy="138" r="2.2" fill="#1e1b3a"><title>2025-12-20: 0</title></circle>
+<circle cx="60" cy="78" r="2.2" fill="#1e1b3a"><title>2025-12-21: 0</title></circle>
+<circle cx="60" cy="88" r="2.2" fill="#1e1b3a"><title>2025-12-22: 0</title></circle>
+<circle cx="60" cy="98" r="3.2" fill="#4c1d95"><title>2025-12-23: 1</title></circle>
+<circle cx="60" cy="108" r="2.2" fill="#1e1b3a"><title>2025-12-24: 0</title></circle>
+<circle cx="60" cy="118" r="2.2" fill="#1e1b3a"><title>2025-12-25: 0</title></circle>
+<circle cx="60" cy="128" r="2.2" fill="#1e1b3a"><title>2025-12-26: 0</title></circle>
+<circle cx="60" cy="138" r="2.2" fill="#1e1b3a"><title>2025-12-27: 0</title></circle>
+<circle cx="70" cy="78" r="2.2" fill="#1e1b3a"><title>2025-12-28: 0</title></circle>
+<circle cx="70" cy="88" r="2.2" fill="#1e1b3a"><title>2025-12-29: 0</title></circle>
+<circle cx="70" cy="98" r="2.2" fill="#1e1b3a"><title>2025-12-30: 0</title></circle>
+<circle cx="70" cy="108" r="2.2" fill="#1e1b3a"><title>2025-12-31: 0</title></circle>
+<circle cx="70" cy="118" r="2.2" fill="#1e1b3a"><title>2026-01-01: 0</title></circle>
+<circle cx="70" cy="128" r="2.2" fill="#1e1b3a"><title>2026-01-02: 0</title></circle>
+<circle cx="70" cy="138" r="2.2" fill="#1e1b3a"><title>2026-01-03: 0</title></circle>
+<circle cx="80" cy="78" r="2.2" fill="#1e1b3a"><title>2026-01-04: 0</title></circle>
+<circle cx="80" cy="88" r="2.2" fill="#1e1b3a"><title>2026-01-05: 0</title></circle>
+<circle cx="80" cy="98" r="2.2" fill="#1e1b3a"><title>2026-01-06: 0</title></circle>
+<circle cx="80" cy="108" r="2.2" fill="#1e1b3a"><title>2026-01-07: 0</title></circle>
+<circle cx="80" cy="118" r="2.2" fill="#1e1b3a"><title>2026-01-08: 0</title></circle>
+<circle cx="80" cy="128" r="2.2" fill="#1e1b3a"><title>2026-01-09: 0</title></circle>
+<circle cx="80" cy="138" r="2.2" fill="#1e1b3a"><title>2026-01-10: 0</title></circle>
+<circle cx="90" cy="78" r="2.2" fill="#1e1b3a"><title>2026-01-11: 0</title></circle>
+<circle cx="90" cy="88" r="2.2" fill="#1e1b3a"><title>2026-01-12: 0</title></circle>
+<circle cx="90" cy="98" r="2.2" fill="#1e1b3a"><title>2026-01-13: 0</title></circle>
+<circle cx="90" cy="108" r="2.2" fill="#1e1b3a"><title>2026-01-14: 0</title></circle>
+<circle cx="90" cy="118" r="2.2" fill="#1e1b3a"><title>2026-01-15: 0</title></circle>
+<circle cx="90" cy="128" r="2.2" fill="#1e1b3a"><title>2026-01-16: 0</title></circle>
+<circle cx="90" cy="138" r="2.2" fill="#1e1b3a"><title>2026-01-17: 0</title></circle>
+<circle cx="100" cy="78" r="2.2" fill="#1e1b3a"><title>2026-01-18: 0</title></circle>
+<circle cx="100" cy="88" r="2.2" fill="#1e1b3a"><title>2026-01-19: 0</title></circle>
+<circle cx="100" cy="98" r="2.2" fill="#1e1b3a"><title>2026-01-20: 0</title></circle>
+<circle cx="100" cy="108" r="2.2" fill="#1e1b3a"><title>2026-01-21: 0</title></circle>
+<circle cx="100" cy="118" r="2.2" fill="#1e1b3a"><title>2026-01-22: 0</title></circle>
+<circle cx="100" cy="128" r="2.2" fill="#1e1b3a"><title>2026-01-23: 0</title></circle>
+<circle cx="100" cy="138" r="2.2" fill="#1e1b3a"><title>2026-01-24: 0</title></circle>
+<circle cx="110" cy="78" r="2.2" fill="#1e1b3a"><title>2026-01-25: 0</title></circle>
+<circle cx="110" cy="88" r="2.2" fill="#1e1b3a"><title>2026-01-26: 0</title></circle>
+<circle cx="110" cy="98" r="2.2" fill="#1e1b3a"><title>2026-01-27: 0</title></circle>
+<circle cx="110" cy="108" r="2.2" fill="#1e1b3a"><title>2026-01-28: 0</title></circle>
+<circle cx="110" cy="118" r="2.2" fill="#1e1b3a"><title>2026-01-29: 0</title></circle>
+<circle cx="110" cy="128" r="2.2" fill="#1e1b3a"><title>2026-01-30: 0</title></circle>
+<circle cx="110" cy="138" r="2.2" fill="#1e1b3a"><title>2026-01-31: 0</title></circle>
+<circle cx="120" cy="78" r="2.2" fill="#1e1b3a"><title>2026-02-01: 0</title></circle>
+<circle cx="120" cy="88" r="2.2" fill="#1e1b3a"><title>2026-02-02: 0</title></circle>
+<circle cx="120" cy="98" r="2.2" fill="#1e1b3a"><title>2026-02-03: 0</title></circle>
+<circle cx="120" cy="108" r="2.2" fill="#1e1b3a"><title>2026-02-04: 0</title></circle>
+<circle cx="120" cy="118" r="2.2" fill="#1e1b3a"><title>2026-02-05: 0</title></circle>
+<circle cx="120" cy="128" r="2.2" fill="#1e1b3a"><title>2026-02-06: 0</title></circle>
+<circle cx="120" cy="138" r="2.2" fill="#1e1b3a"><title>2026-02-07: 0</title></circle>
+<circle cx="130" cy="78" r="2.2" fill="#1e1b3a"><title>2026-02-08: 0</title></circle>
+<circle cx="130" cy="88" r="2.2" fill="#1e1b3a"><title>2026-02-09: 0</title></circle>
+<circle cx="130" cy="98" r="2.2" fill="#1e1b3a"><title>2026-02-10: 0</title></circle>
+<circle cx="130" cy="108" r="2.2" fill="#1e1b3a"><title>2026-02-11: 0</title></circle>
+<circle cx="130" cy="118" r="2.2" fill="#1e1b3a"><title>2026-02-12: 0</title></circle>
+<circle cx="130" cy="128" r="2.2" fill="#1e1b3a"><title>2026-02-13: 0</title></circle>
+<circle cx="130" cy="138" r="2.2" fill="#1e1b3a"><title>2026-02-14: 0</title></circle>
+<circle cx="140" cy="78" r="2.2" fill="#1e1b3a"><title>2026-02-15: 0</title></circle>
+<circle cx="140" cy="88" r="2.2" fill="#1e1b3a"><title>2026-02-16: 0</title></circle>
+<circle cx="140" cy="98" r="2.2" fill="#1e1b3a"><title>2026-02-17: 0</title></circle>
+<circle cx="140" cy="108" r="2.2" fill="#1e1b3a"><title>2026-02-18: 0</title></circle>
+<circle cx="140" cy="118" r="2.2" fill="#1e1b3a"><title>2026-02-19: 0</title></circle>
+<circle cx="140" cy="128" r="2.2" fill="#1e1b3a"><title>2026-02-20: 0</title></circle>
+<circle cx="140" cy="138" r="2.2" fill="#1e1b3a"><title>2026-02-21: 0</title></circle>
+<circle cx="150" cy="78" r="2.2" fill="#1e1b3a"><title>2026-02-22: 0</title></circle>
+<circle cx="150" cy="88" r="2.2" fill="#1e1b3a"><title>2026-02-23: 0</title></circle>
+<circle cx="150" cy="98" r="2.2" fill="#1e1b3a"><title>2026-02-24: 0</title></circle>
+<circle cx="150" cy="108" r="2.2" fill="#1e1b3a"><title>2026-02-25: 0</title></circle>
+<circle cx="150" cy="118" r="2.2" fill="#1e1b3a"><title>2026-02-26: 0</title></circle>
+<circle cx="150" cy="128" r="2.2" fill="#1e1b3a"><title>2026-02-27: 0</title></circle>
+<circle cx="150" cy="138" r="2.2" fill="#1e1b3a"><title>2026-02-28: 0</title></circle>
+<circle cx="160" cy="78" r="2.2" fill="#1e1b3a"><title>2026-03-01: 0</title></circle>
+<circle cx="160" cy="88" r="2.2" fill="#1e1b3a"><title>2026-03-02: 0</title></circle>
+<circle cx="160" cy="98" r="2.2" fill="#1e1b3a"><title>2026-03-03: 0</title></circle>
+<circle cx="160" cy="108" r="2.2" fill="#1e1b3a"><title>2026-03-04: 0</title></circle>
+<circle cx="160" cy="118" r="2.2" fill="#1e1b3a"><title>2026-03-05: 0</title></circle>
+<circle cx="160" cy="128" r="2.2" fill="#1e1b3a"><title>2026-03-06: 0</title></circle>
+<circle cx="160" cy="138" r="2.2" fill="#1e1b3a"><title>2026-03-07: 0</title></circle>
+<circle cx="170" cy="78" r="2.2" fill="#1e1b3a"><title>2026-03-08: 0</title></circle>
+<circle cx="170" cy="88" r="2.2" fill="#1e1b3a"><title>2026-03-09: 0</title></circle>
+<circle cx="170" cy="98" r="2.2" fill="#1e1b3a"><title>2026-03-10: 0</title></circle>
+<circle cx="170" cy="108" r="2.2" fill="#1e1b3a"><title>2026-03-11: 0</title></circle>
+<circle cx="170" cy="118" r="2.2" fill="#1e1b3a"><title>2026-03-12: 0</title></circle>
+<circle cx="170" cy="128" r="3.2" fill="#8b5cf6"><title>2026-03-13: 9</title></circle>
+<circle cx="170" cy="138" r="2.2" fill="#1e1b3a"><title>2026-03-14: 0</title></circle>
+<circle cx="180" cy="78" r="2.2" fill="#1e1b3a"><title>2026-03-15: 0</title></circle>
+<circle cx="180" cy="88" r="2.2" fill="#1e1b3a"><title>2026-03-16: 0</title></circle>
+<circle cx="180" cy="98" r="2.2" fill="#1e1b3a"><title>2026-03-17: 0</title></circle>
+<circle cx="180" cy="108" r="2.2" fill="#1e1b3a"><title>2026-03-18: 0</title></circle>
+<circle cx="180" cy="118" r="2.2" fill="#1e1b3a"><title>2026-03-19: 0</title></circle>
+<circle cx="180" cy="128" r="2.2" fill="#1e1b3a"><title>2026-03-20: 0</title></circle>
+<circle cx="180" cy="138" r="2.2" fill="#1e1b3a"><title>2026-03-21: 0</title></circle>
+<circle cx="190" cy="78" r="2.2" fill="#1e1b3a"><title>2026-03-22: 0</title></circle>
+<circle cx="190" cy="88" r="2.2" fill="#1e1b3a"><title>2026-03-23: 0</title></circle>
+<circle cx="190" cy="98" r="2.2" fill="#1e1b3a"><title>2026-03-24: 0</title></circle>
+<circle cx="190" cy="108" r="2.2" fill="#1e1b3a"><title>2026-03-25: 0</title></circle>
+<circle cx="190" cy="118" r="2.2" fill="#1e1b3a"><title>2026-03-26: 0</title></circle>
+<circle cx="190" cy="128" r="2.2" fill="#1e1b3a"><title>2026-03-27: 0</title></circle>
+<circle cx="190" cy="138" r="2.2" fill="#1e1b3a"><title>2026-03-28: 0</title></circle>
+<circle cx="200" cy="78" r="2.2" fill="#1e1b3a"><title>2026-03-29: 0</title></circle>
+<circle cx="200" cy="88" r="2.2" fill="#1e1b3a"><title>2026-03-30: 0</title></circle>
+<circle cx="200" cy="98" r="2.2" fill="#1e1b3a"><title>2026-03-31: 0</title></circle>
+<circle cx="200" cy="108" r="2.2" fill="#1e1b3a"><title>2026-04-01: 0</title></circle>
+<circle cx="200" cy="118" r="2.2" fill="#1e1b3a"><title>2026-04-02: 0</title></circle>
+<circle cx="200" cy="128" r="2.2" fill="#1e1b3a"><title>2026-04-03: 0</title></circle>
+<circle cx="200" cy="138" r="3.2" fill="#4c1d95"><title>2026-04-04: 2</title></circle>
+<circle cx="210" cy="78" r="2.2" fill="#1e1b3a"><title>2026-04-05: 0</title></circle>
+<circle cx="210" cy="88" r="2.2" fill="#1e1b3a"><title>2026-04-06: 0</title></circle>
+<circle cx="210" cy="98" r="2.2" fill="#1e1b3a"><title>2026-04-07: 0</title></circle>
+<circle cx="210" cy="108" r="2.2" fill="#1e1b3a"><title>2026-04-08: 0</title></circle>
+<circle cx="210" cy="118" r="2.2" fill="#1e1b3a"><title>2026-04-09: 0</title></circle>
+<circle cx="210" cy="128" r="2.2" fill="#1e1b3a"><title>2026-04-10: 0</title></circle>
+<circle cx="210" cy="138" r="3.2" fill="#4c1d95"><title>2026-04-11: 1</title></circle>
+<circle cx="220" cy="78" r="2.2" fill="#1e1b3a"><title>2026-04-12: 0</title></circle>
+<circle cx="220" cy="88" r="2.2" fill="#1e1b3a"><title>2026-04-13: 0</title></circle>
+<circle cx="220" cy="98" r="2.2" fill="#1e1b3a"><title>2026-04-14: 0</title></circle>
+<circle cx="220" cy="108" r="2.2" fill="#1e1b3a"><title>2026-04-15: 0</title></circle>
+<circle cx="220" cy="118" r="2.2" fill="#1e1b3a"><title>2026-04-16: 0</title></circle>
+<circle cx="220" cy="128" r="2.2" fill="#1e1b3a"><title>2026-04-17: 0</title></circle>
+<circle cx="220" cy="138" r="2.2" fill="#1e1b3a"><title>2026-04-18: 0</title></circle>
+<circle cx="230" cy="78" r="2.2" fill="#1e1b3a"><title>2026-04-19: 0</title></circle>
+<circle cx="230" cy="88" r="2.2" fill="#1e1b3a"><title>2026-04-20: 0</title></circle>
+<circle cx="230" cy="98" r="3.2" fill="#4c1d95"><title>2026-04-21: 1</title></circle>
+<circle cx="230" cy="108" r="2.2" fill="#1e1b3a"><title>2026-04-22: 0</title></circle>
+<circle cx="230" cy="118" r="2.2" fill="#1e1b3a"><title>2026-04-23: 0</title></circle>
+<circle cx="230" cy="128" r="2.2" fill="#1e1b3a"><title>2026-04-24: 0</title></circle>
+<circle cx="230" cy="138" r="2.2" fill="#1e1b3a"><title>2026-04-25: 0</title></circle>
+<circle cx="240" cy="78" r="2.2" fill="#1e1b3a"><title>2026-04-26: 0</title></circle>
+<circle cx="240" cy="88" r="2.2" fill="#1e1b3a"><title>2026-04-27: 0</title></circle>
+<circle cx="240" cy="98" r="2.2" fill="#1e1b3a"><title>2026-04-28: 0</title></circle>
+<circle cx="240" cy="108" r="2.2" fill="#1e1b3a"><title>2026-04-29: 0</title></circle>
+<circle cx="240" cy="118" r="2.2" fill="#1e1b3a"><title>2026-04-30: 0</title></circle>
+<circle cx="240" cy="128" r="3.2" fill="#4c1d95"><title>2026-05-01: 3</title></circle>
+<circle cx="240" cy="138" r="2.2" fill="#1e1b3a"><title>2026-05-02: 0</title></circle>
+<circle cx="250" cy="78" r="2.2" fill="#1e1b3a"><title>2026-05-03: 0</title></circle>
+<circle cx="250" cy="88" r="2.2" fill="#1e1b3a"><title>2026-05-04: 0</title></circle>
+<circle cx="250" cy="98" r="2.2" fill="#1e1b3a"><title>2026-05-05: 0</title></circle>
+<circle cx="250" cy="108" r="2.2" fill="#1e1b3a"><title>2026-05-06: 0</title></circle>
+<circle cx="250" cy="118" r="2.2" fill="#1e1b3a"><title>2026-05-07: 0</title></circle>
+<circle cx="250" cy="128" r="2.2" fill="#1e1b3a"><title>2026-05-08: 0</title></circle>
+<circle cx="250" cy="138" r="2.2" fill="#1e1b3a"><title>2026-05-09: 0</title></circle>
+<circle cx="260" cy="78" r="2.2" fill="#1e1b3a"><title>2026-05-10: 0</title></circle>
+<circle cx="260" cy="88" r="2.2" fill="#1e1b3a"><title>2026-05-11: 0</title></circle>
+<circle cx="260" cy="98" r="2.2" fill="#1e1b3a"><title>2026-05-12: 0</title></circle>
+<circle cx="260" cy="108" r="2.2" fill="#1e1b3a"><title>2026-05-13: 0</title></circle>
+<circle cx="260" cy="118" r="2.2" fill="#1e1b3a"><title>2026-05-14: 0</title></circle>
+<circle cx="260" cy="128" r="2.2" fill="#1e1b3a"><title>2026-05-15: 0</title></circle>
+<circle cx="260" cy="138" r="2.2" fill="#1e1b3a"><title>2026-05-16: 0</title></circle>
+<circle cx="270" cy="78" r="2.2" fill="#1e1b3a"><title>2026-05-17: 0</title></circle>
+<circle cx="270" cy="88" r="2.2" fill="#1e1b3a"><title>2026-05-18: 0</title></circle>
+<circle cx="270" cy="98" r="2.2" fill="#1e1b3a"><title>2026-05-19: 0</title></circle>
+<circle cx="270" cy="108" r="2.2" fill="#1e1b3a"><title>2026-05-20: 0</title></circle>
+<circle cx="270" cy="118" r="2.2" fill="#1e1b3a"><title>2026-05-21: 0</title></circle>
+<circle cx="270" cy="128" r="2.2" fill="#1e1b3a"><title>2026-05-22: 0</title></circle>
+<circle cx="270" cy="138" r="2.2" fill="#1e1b3a"><title>2026-05-23: 0</title></circle>
+<circle cx="280" cy="78" r="2.2" fill="#1e1b3a"><title>2026-05-24: 0</title></circle>
+<circle cx="280" cy="88" r="2.2" fill="#1e1b3a"><title>2026-05-25: 0</title></circle>
+<circle cx="280" cy="98" r="2.2" fill="#1e1b3a"><title>2026-05-26: 0</title></circle>
+<circle cx="280" cy="108" r="2.2" fill="#1e1b3a"><title>2026-05-27: 0</title></circle>
+<circle cx="280" cy="118" r="2.2" fill="#1e1b3a"><title>2026-05-28: 0</title></circle>
+<circle cx="280" cy="128" r="2.2" fill="#1e1b3a"><title>2026-05-29: 0</title></circle>
+<circle cx="280" cy="138" r="2.2" fill="#1e1b3a"><title>2026-05-30: 0</title></circle>
+<circle cx="290" cy="78" r="2.2" fill="#1e1b3a"><title>2026-05-31: 0</title></circle>
+<circle cx="290" cy="88" r="2.2" fill="#1e1b3a"><title>2026-06-01: 0</title></circle>
+<circle cx="290" cy="98" r="2.2" fill="#1e1b3a"><title>2026-06-02: 0</title></circle>
+<circle cx="290" cy="108" r="2.2" fill="#1e1b3a"><title>2026-06-03: 0</title></circle>
+<circle cx="290" cy="118" r="2.2" fill="#1e1b3a"><title>2026-06-04: 0</title></circle>
+<circle cx="290" cy="128" r="2.2" fill="#1e1b3a"><title>2026-06-05: 0</title></circle>
+<circle cx="290" cy="138" r="2.2" fill="#1e1b3a"><title>2026-06-06: 0</title></circle>
+<circle cx="300" cy="78" r="2.2" fill="#1e1b3a"><title>2026-06-07: 0</title></circle>
+<circle cx="300" cy="88" r="2.2" fill="#1e1b3a"><title>2026-06-08: 0</title></circle>
+<circle cx="300" cy="98" r="2.2" fill="#1e1b3a"><title>2026-06-09: 0</title></circle>
+<circle cx="300" cy="108" r="2.2" fill="#1e1b3a"><title>2026-06-10: 0</title></circle>
+<circle cx="300" cy="118" r="2.2" fill="#1e1b3a"><title>2026-06-11: 0</title></circle>
+<circle cx="300" cy="128" r="2.2" fill="#1e1b3a"><title>2026-06-12: 0</title></circle>
+<circle cx="300" cy="138" r="2.2" fill="#1e1b3a"><title>2026-06-13: 0</title></circle>
+<circle cx="310" cy="78" r="2.2" fill="#1e1b3a"><title>2026-06-14: 0</title></circle>
+<circle cx="310" cy="88" r="2.2" fill="#1e1b3a"><title>2026-06-15: 0</title></circle>
+<circle cx="310" cy="98" r="2.2" fill="#1e1b3a"><title>2026-06-16: 0</title></circle>
+<circle cx="310" cy="108" r="2.2" fill="#1e1b3a"><title>2026-06-17: 0</title></circle>
+<circle cx="310" cy="118" r="2.2" fill="#1e1b3a"><title>2026-06-18: 0</title></circle>
+<circle cx="310" cy="128" r="2.2" fill="#1e1b3a"><title>2026-06-19: 0</title></circle>
+<circle cx="310" cy="138" r="2.2" fill="#1e1b3a"><title>2026-06-20: 0</title></circle>
+<circle cx="320" cy="78" r="2.2" fill="#1e1b3a"><title>2026-06-21: 0</title></circle>
+<circle cx="320" cy="88" r="2.2" fill="#1e1b3a"><title>2026-06-22: 0</title></circle>
+<circle cx="320" cy="98" r="2.2" fill="#1e1b3a"><title>2026-06-23: 0</title></circle>
+<circle cx="320" cy="108" r="2.2" fill="#1e1b3a"><title>2026-06-24: 0</title></circle>
+<circle cx="320" cy="118" r="2.2" fill="#1e1b3a"><title>2026-06-25: 0</title></circle>
+<circle cx="320" cy="128" r="2.2" fill="#1e1b3a"><title>2026-06-26: 0</title></circle>
+<circle cx="320" cy="138" r="2.2" fill="#1e1b3a"><title>2026-06-27: 0</title></circle>
+<circle cx="330" cy="78" r="2.2" fill="#1e1b3a"><title>2026-06-28: 0</title></circle>
+<circle cx="330" cy="88" r="2.2" fill="#1e1b3a"><title>2026-06-29: 0</title></circle>
+<circle cx="330" cy="98" r="2.2" fill="#1e1b3a"><title>2026-06-30: 0</title></circle>
+<circle cx="330" cy="108" r="2.2" fill="#1e1b3a"><title>2026-07-01: 0</title></circle>
+<circle cx="330" cy="118" r="2.2" fill="#1e1b3a"><title>2026-07-02: 0</title></circle>
+<circle cx="330" cy="128" r="2.2" fill="#1e1b3a"><title>2026-07-03: 0</title></circle>
+<circle cx="330" cy="138" r="2.2" fill="#1e1b3a"><title>2026-07-04: 0</title></circle>
+<circle cx="340" cy="78" r="2.2" fill="#1e1b3a"><title>2026-07-05: 0</title></circle>
+<circle cx="340" cy="88" r="2.2" fill="#1e1b3a"><title>2026-07-06: 0</title></circle>
+<circle cx="340" cy="98" r="2.2" fill="#1e1b3a"><title>2026-07-07: 0</title></circle>
+<circle cx="340" cy="108" r="2.2" fill="#1e1b3a"><title>2026-07-08: 0</title></circle>
+<circle cx="340" cy="118" r="2.2" fill="#1e1b3a"><title>2026-07-09: 0</title></circle>
+<circle cx="340" cy="128" r="2.2" fill="#1e1b3a"><title>2026-07-10: 0</title></circle>
+<circle cx="340" cy="138" r="2.2" fill="#1e1b3a"><title>2026-07-11: 0</title></circle>
+<circle cx="350" cy="78" r="2.2" fill="#1e1b3a"><title>2026-07-12: 0</title></circle>
+<circle cx="350" cy="88" r="2.2" fill="#1e1b3a"><title>2026-07-13: 0</title></circle>
+<circle cx="350" cy="98" r="2.2" fill="#1e1b3a"><title>2026-07-14: 0</title></circle>
+<circle cx="350" cy="108" r="2.2" fill="#1e1b3a"><title>2026-07-15: 0</title></circle>
+<circle cx="350" cy="118" r="2.2" fill="#1e1b3a"><title>2026-07-16: 0</title></circle>
+<circle cx="350" cy="128" r="2.2" fill="#1e1b3a"><title>2026-07-17: 0</title></circle>
+<circle cx="350" cy="138" r="2.2" fill="#1e1b3a"><title>2026-07-18: 0</title></circle>
+<circle cx="360" cy="78" r="2.2" fill="#1e1b3a"><title>2026-07-19: 0</title></circle>
+<circle cx="360" cy="88" r="2.2" fill="#1e1b3a"><title>2026-07-20: 0</title></circle>
+<circle cx="360" cy="98" r="2.2" fill="#1e1b3a"><title>2026-07-21: 0</title></circle>
+<circle cx="360" cy="108" r="2.2" fill="#1e1b3a"><title>2026-07-22: 0</title></circle>
+<circle cx="360" cy="118" r="2.2" fill="#1e1b3a"><title>2026-07-23: 0</title></circle>
+<circle cx="360" cy="128" r="2.2" fill="#1e1b3a"><title>2026-07-24: 0</title></circle>
+<circle cx="360" cy="138" r="2.2" fill="#1e1b3a"><title>2026-07-25: 0</title></circle>
+<circle cx="370" cy="78" r="2.2" fill="#1e1b3a"><title>2026-07-26: 0</title></circle>
+<circle cx="370" cy="88" r="2.2" fill="#1e1b3a"><title>2026-07-27: 0</title></circle>
+<circle cx="370" cy="98" r="2.2" fill="#1e1b3a"><title>2026-07-28: 0</title></circle>
+<circle cx="370" cy="108" r="2.2" fill="#1e1b3a"><title>2026-07-29: 0</title></circle>
+<circle cx="370" cy="118" r="2.2" fill="#1e1b3a"><title>2026-07-30: 0</title></circle>
+<circle cx="370" cy="128" r="2.2" fill="#1e1b3a"><title>2026-07-31: 0</title></circle>
+<circle cx="370" cy="138" r="2.2" fill="#1e1b3a"><title>2026-08-01: 0</title></circle>
+<circle cx="380" cy="78" r="2.2" fill="#1e1b3a"><title>2026-08-02: 0</title></circle>
+<circle cx="380" cy="88" r="2.2" fill="#1e1b3a"><title>2026-08-03: 0</title></circle>
+<circle cx="380" cy="98" r="2.2" fill="#1e1b3a"><title>2026-08-04: 0</title></circle>
+<circle cx="380" cy="108" r="2.2" fill="#1e1b3a"><title>2026-08-05: 0</title></circle>
+<circle cx="380" cy="118" r="2.2" fill="#1e1b3a"><title>2026-08-06: 0</title></circle>
+<circle cx="380" cy="128" r="2.2" fill="#1e1b3a"><title>2026-08-07: 0</title></circle>
+<circle cx="380" cy="138" r="2.2" fill="#1e1b3a"><title>2026-08-08: 0</title></circle>
+<circle cx="390" cy="78" r="2.2" fill="#1e1b3a"><title>2026-08-09: 0</title></circle>
+<circle cx="390" cy="88" r="2.2" fill="#1e1b3a"><title>2026-08-10: 0</title></circle>
+<circle cx="390" cy="98" r="2.2" fill="#1e1b3a"><title>2026-08-11: 0</title></circle>
+<circle cx="390" cy="108" r="2.2" fill="#1e1b3a"><title>2026-08-12: 0</title></circle>
+<circle cx="390" cy="118" r="2.2" fill="#1e1b3a"><title>2026-08-13: 0</title></circle>
+<circle cx="390" cy="128" r="2.2" fill="#1e1b3a"><title>2026-08-14: 0</title></circle>
+<circle cx="390" cy="138" r="2.2" fill="#1e1b3a"><title>2026-08-15: 0</title></circle>
+<circle cx="400" cy="78" r="2.2" fill="#1e1b3a"><title>2026-08-16: 0</title></circle>
+<circle cx="400" cy="88" r="2.2" fill="#1e1b3a"><title>2026-08-17: 0</title></circle>
+<circle cx="400" cy="98" r="2.2" fill="#1e1b3a"><title>2026-08-18: 0</title></circle>
+<circle cx="400" cy="108" r="2.2" fill="#1e1b3a"><title>2026-08-19: 0</title></circle>
+<circle cx="400" cy="118" r="2.2" fill="#1e1b3a"><title>2026-08-20: 0</title></circle>
+<circle class="pulse" cx="400" cy="128" r="3.2" fill="#c4b5fd"><title>2026-08-21: 20</title></circle>
+<circle cx="400" cy="138" r="3.2" fill="#6d28d9"><title>2026-08-22: 7</title></circle>
+<circle cx="410" cy="78" r="2.2" fill="#1e1b3a"><title>2026-08-23: 0</title></circle>
+<circle cx="410" cy="88" r="3.2" fill="#4c1d95"><title>2026-08-24: 1</title></circle>
+<circle cx="410" cy="98" r="2.2" fill="#1e1b3a"><title>2026-08-25: 0</title></circle>
+<circle cx="410" cy="108" r="2.2" fill="#1e1b3a"><title>2026-08-26: 0</title></circle>
+<circle cx="410" cy="118" r="2.2" fill="#1e1b3a"><title>2026-08-27: 0</title></circle>
+<circle cx="410" cy="128" r="2.2" fill="#1e1b3a"><title>2026-08-28: 0</title></circle>
+<circle cx="410" cy="138" r="2.2" fill="#1e1b3a"><title>2026-08-29: 0</title></circle>
+<circle cx="420" cy="78" r="2.2" fill="#1e1b3a"><title>2026-08-30: 0</title></circle>
+<circle cx="420" cy="88" r="2.2" fill="#1e1b3a"><title>2026-08-31: 0</title></circle>
+<circle cx="420" cy="98" r="2.2" fill="#1e1b3a"><title>2026-09-01: 0</title></circle>
+<circle cx="420" cy="108" r="2.2" fill="#1e1b3a"><title>2026-09-02: 0</title></circle>
+<circle cx="420" cy="118" r="3.2" fill="#4c1d95"><title>2026-09-03: 2</title></circle>
+<circle cx="420" cy="128" r="3.2" fill="#4c1d95"><title>2026-09-04: 2</title></circle>
+<circle cx="420" cy="138" r="2.2" fill="#1e1b3a"><title>2026-09-05: 0</title></circle>
+<circle cx="430" cy="78" r="2.2" fill="#1e1b3a"><title>2026-09-06: 0</title></circle>
+<circle cx="430" cy="88" r="2.2" fill="#1e1b3a"><title>2026-09-07: 0</title></circle>
+<circle cx="430" cy="98" r="2.2" fill="#1e1b3a"><title>2026-09-08: 0</title></circle>
+<circle cx="430" cy="108" r="2.2" fill="#1e1b3a"><title>2026-09-09: 0</title></circle>
+<circle cx="430" cy="118" r="2.2" fill="#1e1b3a"><title>2026-09-10: 0</title></circle>
+<circle cx="430" cy="128" r="2.2" fill="#1e1b3a"><title>2026-09-11: 0</title></circle>
+<circle cx="430" cy="138" r="2.2" fill="#1e1b3a"><title>2026-09-12: 0</title></circle>
+<circle cx="440" cy="78" r="2.2" fill="#1e1b3a"><title>2026-09-13: 0</title></circle>
+<circle cx="440" cy="88" r="2.2" fill="#1e1b3a"><title>2026-09-14: 0</title></circle>
+<circle cx="440" cy="98" r="2.2" fill="#1e1b3a"><title>2026-09-15: 0</title></circle>
+<circle cx="440" cy="108" r="2.2" fill="#1e1b3a"><title>2026-09-16: 0</title></circle>
+<circle cx="440" cy="118" r="2.2" fill="#1e1b3a"><title>2026-09-17: 0</title></circle>
+<circle cx="440" cy="128" r="2.2" fill="#1e1b3a"><title>2026-09-18: 0</title></circle>
+<circle cx="440" cy="138" r="2.2" fill="#1e1b3a"><title>2026-09-19: 0</title></circle>
+<circle cx="450" cy="78" r="2.2" fill="#1e1b3a"><title>2026-09-20: 0</title></circle>
+<circle cx="450" cy="88" r="2.2" fill="#1e1b3a"><title>2026-09-21: 0</title></circle>
+<circle cx="450" cy="98" r="2.2" fill="#1e1b3a"><title>2026-09-22: 0</title></circle>
+<circle cx="450" cy="108" r="2.2" fill="#1e1b3a"><title>2026-09-23: 0</title></circle>
+<circle cx="450" cy="118" r="2.2" fill="#1e1b3a"><title>2026-09-24: 0</title></circle>
+<circle cx="450" cy="128" r="2.2" fill="#1e1b3a"><title>2026-09-25: 0</title></circle>
+<circle cx="450" cy="138" r="2.2" fill="#1e1b3a"><title>2026-09-26: 0</title></circle>
+<circle cx="460" cy="78" r="2.2" fill="#1e1b3a"><title>2026-09-27: 0</title></circle>
+<circle cx="460" cy="88" r="2.2" fill="#1e1b3a"><title>2026-09-28: 0</title></circle>
+<circle cx="460" cy="98" r="2.2" fill="#1e1b3a"><title>2026-09-29: 0</title></circle>
+<circle cx="460" cy="108" r="2.2" fill="#1e1b3a"><title>2026-09-30: 0</title></circle>
+<circle cx="460" cy="118" r="2.2" fill="#1e1b3a"><title>2026-10-01: 0</title></circle>
+<circle cx="460" cy="128" r="2.2" fill="#1e1b3a"><title>2026-10-02: 0</title></circle>
+<circle cx="460" cy="138" r="2.2" fill="#1e1b3a"><title>2026-10-03: 0</title></circle>
+<circle cx="470" cy="78" r="2.2" fill="#1e1b3a"><title>2026-10-04: 0</title></circle>
+<circle cx="470" cy="88" r="2.2" fill="#1e1b3a"><title>2026-10-05: 0</title></circle>
+<circle cx="470" cy="98" r="2.2" fill="#1e1b3a"><title>2026-10-06: 0</title></circle>
+<circle cx="470" cy="108" r="2.2" fill="#1e1b3a"><title>2026-10-07: 0</title></circle>
+<circle cx="470" cy="118" r="2.2" fill="#1e1b3a"><title>2026-10-08: 0</title></circle>
+<circle cx="470" cy="128" r="2.2" fill="#1e1b3a"><title>2026-10-09: 0</title></circle>
+<circle cx="470" cy="138" r="2.2" fill="#1e1b3a"><title>2026-10-10: 0</title></circle>
+<circle cx="480" cy="78" r="2.2" fill="#1e1b3a"><title>2026-10-11: 0</title></circle>
+<circle cx="480" cy="88" r="2.2" fill="#1e1b3a"><title>2026-10-12: 0</title></circle>
+<circle cx="480" cy="98" r="2.2" fill="#1e1b3a"><title>2026-10-13: 0</title></circle>
+<circle cx="480" cy="108" r="2.2" fill="#1e1b3a"><title>2026-10-14: 0</title></circle>
+<circle cx="480" cy="118" r="2.2" fill="#1e1b3a"><title>2026-10-15: 0</title></circle>
+<circle cx="480" cy="128" r="2.2" fill="#1e1b3a"><title>2026-10-16: 0</title></circle>
+<circle cx="480" cy="138" r="2.2" fill="#1e1b3a"><title>2026-10-17: 0</title></circle>
+<circle cx="490" cy="78" r="2.2" fill="#1e1b3a"><title>2026-10-18: 0</title></circle>
+<circle cx="490" cy="88" r="2.2" fill="#1e1b3a"><title>2026-10-19: 0</title></circle>
+<circle cx="490" cy="98" r="2.2" fill="#1e1b3a"><title>2026-10-20: 0</title></circle>
+<circle cx="490" cy="108" r="2.2" fill="#1e1b3a"><title>2026-10-21: 0</title></circle>
+<circle cx="490" cy="118" r="2.2" fill="#1e1b3a"><title>2026-10-22: 0</title></circle>
+<circle cx="490" cy="128" r="2.2" fill="#1e1b3a"><title>2026-10-23: 0</title></circle>
+<circle cx="490" cy="138" r="2.2" fill="#1e1b3a"><title>2026-10-24: 0</title></circle>
+<circle cx="500" cy="78" r="2.2" fill="#1e1b3a"><title>2026-10-25: 0</title></circle>
+<circle cx="500" cy="88" r="2.2" fill="#1e1b3a"><title>2026-10-26: 0</title></circle>
+<circle cx="500" cy="98" r="2.2" fill="#1e1b3a"><title>2026-10-27: 0</title></circle>
+<circle cx="500" cy="108" r="2.2" fill="#1e1b3a"><title>2026-10-28: 0</title></circle>
+<circle cx="500" cy="118" r="2.2" fill="#1e1b3a"><title>2026-10-29: 0</title></circle>
+<circle cx="500" cy="128" r="2.2" fill="#1e1b3a"><title>2026-10-30: 0</title></circle>
+<circle cx="500" cy="138" r="2.2" fill="#1e1b3a"><title>2026-10-31: 0</title></circle>
+<circle cx="510" cy="78" r="2.2" fill="#1e1b3a"><title>2026-11-01: 0</title></circle>
+<circle cx="510" cy="88" r="2.2" fill="#1e1b3a"><title>2026-11-02: 0</title></circle>
+<circle cx="510" cy="98" r="2.2" fill="#1e1b3a"><title>2026-11-03: 0</title></circle>
+<circle cx="510" cy="108" r="2.2" fill="#1e1b3a"><title>2026-11-04: 0</title></circle>
+<circle cx="510" cy="118" r="2.2" fill="#1e1b3a"><title>2026-11-05: 0</title></circle>
+<circle cx="510" cy="128" r="2.2" fill="#1e1b3a"><title>2026-11-06: 0</title></circle>
+<circle cx="510" cy="138" r="2.2" fill="#1e1b3a"><title>2026-11-07: 0</title></circle>
+<circle cx="520" cy="78" r="2.2" fill="#1e1b3a"><title>2026-11-08: 0</title></circle>
+<circle cx="520" cy="88" r="2.2" fill="#1e1b3a"><title>2026-11-09: 0</title></circle>
+<circle cx="520" cy="98" r="2.2" fill="#1e1b3a"><title>2026-11-10: 0</title></circle>
+<circle cx="520" cy="108" r="2.2" fill="#1e1b3a"><title>2026-11-11: 0</title></circle>
+<circle cx="520" cy="118" r="2.2" fill="#1e1b3a"><title>2026-11-12: 0</title></circle>
+<circle cx="520" cy="128" r="2.2" fill="#1e1b3a"><title>2026-11-13: 0</title></circle>
+<circle cx="520" cy="138" r="2.2" fill="#1e1b3a"><title>2026-11-14: 0</title></circle>
+<circle cx="530" cy="78" r="2.2" fill="#1e1b3a"><title>2026-11-15: 0</title></circle>
+<circle cx="530" cy="88" r="2.2" fill="#1e1b3a"><title>2026-11-16: 0</title></circle>
+<circle cx="530" cy="98" r="2.2" fill="#1e1b3a"><title>2026-11-17: 0</title></circle>
+<circle cx="530" cy="108" r="2.2" fill="#1e1b3a"><title>2026-11-18: 0</title></circle>
+<circle cx="530" cy="118" r="2.2" fill="#1e1b3a"><title>2026-11-19: 0</title></circle>
+<circle cx="530" cy="128" r="2.2" fill="#1e1b3a"><title>2026-11-20: 0</title></circle>
+<circle cx="530" cy="138" r="2.2" fill="#1e1b3a"><title>2026-11-21: 0</title></circle>
+<circle cx="540" cy="78" r="2.2" fill="#1e1b3a"><title>2026-11-22: 0</title></circle>
+<circle cx="540" cy="88" r="2.2" fill="#1e1b3a"><title>2026-11-23: 0</title></circle>
+<circle cx="540" cy="98" r="2.2" fill="#1e1b3a"><title>2026-11-24: 0</title></circle>
+<circle cx="540" cy="108" r="2.2" fill="#1e1b3a"><title>2026-11-25: 0</title></circle>
+<circle cx="540" cy="118" r="2.2" fill="#1e1b3a"><title>2026-11-26: 0</title></circle>
+<circle cx="540" cy="128" r="2.2" fill="#1e1b3a"><title>2026-11-27: 0</title></circle>
+<circle cx="540" cy="138" r="2.2" fill="#1e1b3a"><title>2026-11-28: 0</title></circle>
+<circle cx="550" cy="78" r="2.2" fill="#1e1b3a"><title>2026-11-29: 0</title></circle>
+<circle cx="550" cy="88" r="2.2" fill="#1e1b3a"><title>2026-11-30: 0</title></circle>
+<circle cx="550" cy="98" r="2.2" fill="#1e1b3a"><title>2026-12-01: 0</title></circle>
+<circle cx="550" cy="108" r="2.2" fill="#1e1b3a"><title>2026-12-02: 0</title></circle>
+<circle cx="550" cy="118" r="2.2" fill="#1e1b3a"><title>2026-12-03: 0</title></circle>
+<circle class="pulse" cx="550" cy="128" r="3.2" fill="#c4b5fd"><title>2026-12-04: 16</title></circle>
+<rect class="scan" x="6" y="72" width="20" height="72" fill="url(#scan)"/>
+<path d="M400,128 Q527.5,68 655,182" fill="none" stroke="#8b5cf6" stroke-opacity=".12"/>
+<circle r="2.6" fill="#e9d5ff"><animateMotion dur="2.2s" begin="0.00s" repeatCount="indefinite" path="M400,128 Q527.5,68 655,182"/></circle>
+<path d="M550,128 Q602.5,68 655,182" fill="none" stroke="#8b5cf6" stroke-opacity=".12"/>
+<circle r="2.6" fill="#e9d5ff"><animateMotion dur="2.6s" begin="0.35s" repeatCount="indefinite" path="M550,128 Q602.5,68 655,182"/></circle>
+<path d="M170,128 Q412.5,68 655,182" fill="none" stroke="#8b5cf6" stroke-opacity=".12"/>
+<circle r="2.6" fill="#e9d5ff"><animateMotion dur="3.0s" begin="0.70s" repeatCount="indefinite" path="M170,128 Q412.5,68 655,182"/></circle>
+<path d="M400,138 Q527.5,78 655,182" fill="none" stroke="#8b5cf6" stroke-opacity=".12"/>
+<circle r="2.6" fill="#e9d5ff"><animateMotion dur="3.4s" begin="1.05s" repeatCount="indefinite" path="M400,138 Q527.5,78 655,182"/></circle>
+<path d="M240,128 Q447.5,68 655,182" fill="none" stroke="#8b5cf6" stroke-opacity=".12"/>
+<circle r="2.6" fill="#e9d5ff"><animateMotion dur="2.2s" begin="1.40s" repeatCount="indefinite" path="M240,128 Q447.5,68 655,182"/></circle>
+<path d="M420,128 Q537.5,68 655,182" fill="none" stroke="#8b5cf6" stroke-opacity=".12"/>
+<circle r="2.6" fill="#e9d5ff"><animateMotion dur="2.6s" begin="1.75s" repeatCount="indefinite" path="M420,128 Q537.5,68 655,182"/></circle>
+<path d="M420,118 Q537.5,58 655,182" fill="none" stroke="#8b5cf6" stroke-opacity=".12"/>
+<circle r="2.6" fill="#e9d5ff"><animateMotion dur="3.0s" begin="2.10s" repeatCount="indefinite" path="M420,118 Q537.5,58 655,182"/></circle>
+<path d="M200,138 Q427.5,78 655,182" fill="none" stroke="#8b5cf6" stroke-opacity=".12"/>
+<circle r="2.6" fill="#e9d5ff"><animateMotion dur="3.4s" begin="2.45s" repeatCount="indefinite" path="M200,138 Q427.5,78 655,182"/></circle>
+<path d="M410,88 Q532.5,28 655,182" fill="none" stroke="#8b5cf6" stroke-opacity=".12"/>
+<circle r="2.6" fill="#e9d5ff"><animateMotion dur="2.2s" begin="2.80s" repeatCount="indefinite" path="M410,88 Q532.5,28 655,182"/></circle>
+<path d="M230,98 Q442.5,38 655,182" fill="none" stroke="#8b5cf6" stroke-opacity=".12"/>
+<circle r="2.6" fill="#e9d5ff"><animateMotion dur="2.6s" begin="3.15s" repeatCount="indefinite" path="M230,98 Q442.5,38 655,182"/></circle>
+<path d="M210,138 Q432.5,78 655,182" fill="none" stroke="#8b5cf6" stroke-opacity=".12"/>
+<circle r="2.6" fill="#e9d5ff"><animateMotion dur="3.0s" begin="3.50s" repeatCount="indefinite" path="M210,138 Q432.5,78 655,182"/></circle>
+<path d="M60,98 Q357.5,38 655,182" fill="none" stroke="#8b5cf6" stroke-opacity=".12"/>
+<circle r="2.6" fill="#e9d5ff"><animateMotion dur="3.4s" begin="3.85s" repeatCount="indefinite" path="M60,98 Q357.5,38 655,182"/></circle>
+<text x="26" y="236" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="11" fill="#f87171">▸ UNTRUSTED NET <tspan fill="#6b7280">· 203.0.113.0/24</tspan></text>
+<rect x="26" y="248" width="150" height="86" rx="8" fill="#ef4444" fill-opacity=".06" stroke="#ef4444" stroke-opacity=".4" stroke-dasharray="4 3"/>
+<rect x="41" y="262" width="14" height="12" rx="2" fill="#7f1d1d" stroke="#f87171"/><rect x="45" y="266" width="6" height="2" fill="#fca5a5"/>
+<rect x="75" y="262" width="14" height="12" rx="2" fill="#7f1d1d" stroke="#f87171"/><rect x="79" y="266" width="6" height="2" fill="#fca5a5"/>
+<rect x="109" y="262" width="14" height="12" rx="2" fill="#7f1d1d" stroke="#f87171"/><rect x="113" y="266" width="6" height="2" fill="#fca5a5"/>
+<rect x="143" y="262" width="14" height="12" rx="2" fill="#7f1d1d" stroke="#f87171"/><rect x="147" y="266" width="6" height="2" fill="#fca5a5"/>
+<rect x="41" y="288" width="14" height="12" rx="2" fill="#7f1d1d" stroke="#f87171"/><rect x="45" y="292" width="6" height="2" fill="#fca5a5"/>
+<rect x="75" y="288" width="14" height="12" rx="2" fill="#7f1d1d" stroke="#f87171"/><rect x="79" y="292" width="6" height="2" fill="#fca5a5"/>
+<rect x="109" y="288" width="14" height="12" rx="2" fill="#7f1d1d" stroke="#f87171"/><rect x="113" y="292" width="6" height="2" fill="#fca5a5"/>
+<rect x="143" y="288" width="14" height="12" rx="2" fill="#7f1d1d" stroke="#f87171"/><rect x="147" y="292" width="6" height="2" fill="#fca5a5"/>
+<circle r="2.4" fill="#f87171"><animateMotion dur="1.10s" begin="0.00s" repeatCount="indefinite" path="M48,268 C228,268 480,150 596,150"/></circle>
+<circle r="2.4" fill="#f87171"><animateMotion dur="1.35s" begin="0.17s" repeatCount="indefinite" path="M82,268 C262,268 480,173 596,173"/></circle>
+<circle r="2.4" fill="#f87171"><animateMotion dur="1.60s" begin="0.34s" repeatCount="indefinite" path="M116,268 C296,268 480,196 596,196"/></circle>
+<circle r="2.4" fill="#f87171"><animateMotion dur="1.10s" begin="0.51s" repeatCount="indefinite" path="M150,268 C330,268 480,219 596,219"/></circle>
+<circle r="2.4" fill="#f87171"><animateMotion dur="1.35s" begin="0.68s" repeatCount="indefinite" path="M48,294 C228,294 480,242 596,242"/></circle>
+<circle r="2.4" fill="#f87171"><animateMotion dur="1.60s" begin="0.85s" repeatCount="indefinite" path="M82,294 C262,294 480,265 596,265"/></circle>
+<circle r="2.4" fill="#f87171"><animateMotion dur="1.10s" begin="1.02s" repeatCount="indefinite" path="M116,294 C296,294 480,288 596,288"/></circle>
+<circle r="2.4" fill="#f87171"><animateMotion dur="1.35s" begin="1.19s" repeatCount="indefinite" path="M150,294 C330,294 480,161 596,161"/></circle>
+<circle r="2.4" fill="#f87171"><animateMotion dur="1.60s" begin="1.36s" repeatCount="indefinite" path="M48,268 C228,268 480,184 596,184"/></circle>
+<circle r="2.4" fill="#f87171"><animateMotion dur="1.10s" begin="1.53s" repeatCount="indefinite" path="M82,268 C262,268 480,207 596,207"/></circle>
+<circle r="2.4" fill="#f87171"><animateMotion dur="1.35s" begin="1.70s" repeatCount="indefinite" path="M116,268 C296,268 480,230 596,230"/></circle>
+<circle r="2.4" fill="#f87171"><animateMotion dur="1.60s" begin="1.87s" repeatCount="indefinite" path="M150,268 C330,268 480,253 596,253"/></circle>
+<circle r="2.4" fill="#f87171"><animateMotion dur="1.10s" begin="2.04s" repeatCount="indefinite" path="M48,294 C228,294 480,276 596,276"/></circle>
+<circle r="2.4" fill="#f87171"><animateMotion dur="1.35s" begin="2.21s" repeatCount="indefinite" path="M82,294 C262,294 480,299 596,299"/></circle>
+<circle r="2.4" fill="#f87171"><animateMotion dur="1.60s" begin="2.38s" repeatCount="indefinite" path="M116,294 C296,294 480,172 596,172"/></circle>
+<circle r="2.4" fill="#f87171"><animateMotion dur="1.10s" begin="2.55s" repeatCount="indefinite" path="M150,294 C330,294 480,195 596,195"/></circle>
+<rect x="597" y="50" width="6" height="320" fill="url(#fw)"/>
+<circle class="hit" style="animation-delay:0.00s" cx="596" cy="160" r="9" fill="none" stroke="#fca5a5" stroke-width="2"/>
+<circle class="hit" style="animation-delay:0.23s" cx="596" cy="188" r="9" fill="none" stroke="#fca5a5" stroke-width="2"/>
+<circle class="hit" style="animation-delay:0.46s" cx="596" cy="216" r="9" fill="none" stroke="#fca5a5" stroke-width="2"/>
+<circle class="hit" style="animation-delay:0.69s" cx="596" cy="244" r="9" fill="none" stroke="#fca5a5" stroke-width="2"/>
+<circle class="hit" style="animation-delay:0.92s" cx="596" cy="272" r="9" fill="none" stroke="#fca5a5" stroke-width="2"/>
+<text x="600" y="366" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10" fill="#f87171" text-anchor="middle">FIREWALL</text>
+<circle class="ring" cx="655" cy="182" r="26" fill="none" stroke="#a78bfa"/>
+<path d="M655,154 L677,164 L677,184 Q677,204 655,214 Q633,204 633,184 L633,164 Z" fill="#1e1b3a" stroke="#a78bfa" stroke-width="2"/>
+<text x="655" y="187" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="11" font-weight="700" fill="#e9d5ff" text-anchor="middle">IDS</text>
+<text x="655" y="234" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10" fill="#a78bfa" text-anchor="middle">gateway</text>
+<rect x="692" y="46" width="188" height="250" rx="8" fill="#000" fill-opacity=".35" stroke="#7c3aed" stroke-opacity=".3"/>
+<text class="log" style="animation-delay:0.0s" x="700" y="58" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10.5"><tspan fill="#a78bfa">[INFO]</tspan><tspan fill="#d1d5db"> 370 nodes online</tspan></text>
+<text class="log" style="animation-delay:0.9s" x="700" y="80" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10.5"><tspan fill="#a78bfa">[INFO]</tspan><tspan fill="#d1d5db"> 65 packets / yr</tspan></text>
+<text class="log" style="animation-delay:1.8s" x="700" y="102" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10.5"><tspan fill="#a78bfa">[INFO]</tspan><tspan fill="#d1d5db"> peak 20 @ 08-21</tspan></text>
+<text class="log" style="animation-delay:2.7s" x="700" y="124" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10.5"><tspan fill="#a78bfa">[INFO]</tspan><tspan fill="#d1d5db"> 16 packets / 7d</tspan></text>
+<text class="log" style="animation-delay:3.6s" x="700" y="146" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10.5"><tspan fill="#f59e0b">[WARN]</tspan><tspan fill="#d1d5db"> SYN flood inbound</tspan></text>
+<text class="log" style="animation-delay:4.5s" x="700" y="168" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10.5"><tspan fill="#f59e0b">[WARN]</tspan><tspan fill="#d1d5db"> rate 9.8k pkt/s</tspan></text>
+<text class="log" style="animation-delay:5.4s" x="700" y="190" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10.5"><tspan fill="#ef4444">[DROP]</tspan><tspan fill="#d1d5db"> 203.0.113.0/24</tspan></text>
+<text class="log" style="animation-delay:6.3s" x="700" y="212" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10.5"><tspan fill="#ef4444">[DROP]</tspan><tspan fill="#d1d5db"> smote+rf model hit</tspan></text>
+<text class="log" style="animation-delay:7.2s" x="700" y="234" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10.5"><tspan fill="#22c55e">[ OK ]</tspan><tspan fill="#d1d5db"> legit traffic pass</tspan></text>
+<text class="log" style="animation-delay:8.1s" x="700" y="256" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10.5"><tspan fill="#22c55e">[ OK ]</tspan><tspan fill="#d1d5db"> mesh secure ✓</tspan></text>
+<g font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="9">
+<rect x="692" y="312" width="86" height="18" rx="4" fill="#1e1b3a" stroke="#7c3aed" stroke-opacity=".5"/><text x="698" y="324.5" fill="#9ca3af">TOTAL <tspan fill="#e9d5ff" font-weight="700">65</tspan></text>
+<rect x="784" y="312" width="86" height="18" rx="4" fill="#1e1b3a" stroke="#7c3aed" stroke-opacity=".5"/><text x="790" y="324.5" fill="#9ca3af">ACTIVE <tspan fill="#e9d5ff" font-weight="700">12d</tspan></text>
+<rect x="692" y="334" width="86" height="18" rx="4" fill="#1e1b3a" stroke="#7c3aed" stroke-opacity=".5"/><text x="698" y="346.5" fill="#9ca3af">STREAK <tspan fill="#e9d5ff" font-weight="700">1d</tspan></text>
+<rect x="784" y="334" width="86" height="18" rx="4" fill="#1e1b3a" stroke="#7c3aed" stroke-opacity=".5"/><text x="790" y="346.5" fill="#9ca3af">LONGEST <tspan fill="#e9d5ff" font-weight="700">2d</tspan></text>
+<rect x="692" y="356" width="86" height="18" rx="4" fill="#1e1b3a" stroke="#7c3aed" stroke-opacity=".5"/><text x="698" y="368.5" fill="#9ca3af">REPOS <tspan fill="#e9d5ff" font-weight="700">31</tspan></text>
+</g></svg>
