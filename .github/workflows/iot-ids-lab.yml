@@ -1,22 +1,23 @@
-name: GitHub Profile 3D Contrib
+name: IoT-IDS Lab
 
 on:
   schedule:
-    - cron: "0 18 * * *"   # tiap hari jam 01:00 WIB
+    - cron: "0 17 * * *"   # tiap hari jam 00:00 WIB
   workflow_dispatch:
   push:
     branches: [main]
+    paths: ["scripts/**", ".github/workflows/iot-ids-lab.yml"]
 
 permissions:
   contents: write
 
 jobs:
-  build:
+  generate:
     runs-on: ubuntu-latest
-    name: generate-github-profile-3d-contrib
     steps:
       - uses: actions/checkout@v4
-      - uses: yoshi389111/github-profile-3d-contrib@latest
+      - name: Generate IoT-IDS Lab SVGs from contribution data
+        run: python3 scripts/generate.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
@@ -24,7 +25,7 @@ jobs:
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
-          git add -A .
-          if git commit -m "chore: update 3D contribution graph"; then
+          git add assets/generated
+          if git commit -m "chore: update IoT-IDS lab"; then
             git push
           fi
