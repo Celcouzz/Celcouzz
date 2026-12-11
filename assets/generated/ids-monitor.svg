@@ -49,7 +49,7 @@
 <path d="M895,353 L895,375 L873,375" fill="none" stroke="#facc15" stroke-width="1.6" stroke-opacity=".7"/><path d="M895,371 l4,4 l-4,4 l-4,-4z" fill="#facc15" fill-opacity=".55"/>
 <circle cx="22" cy="20" r="5" fill="#ef4444"/><circle cx="38" cy="20" r="5" fill="#f59e0b"/><circle cx="54" cy="20" r="5" fill="#22c55e"/>
 <text x="72" y="24" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="12" fill="#a78bfa">celcouzz-ids@malang:~$ <tspan fill="#e9d5ff">./monitor --mesh github.com/Celcouzz</tspan><tspan class="blink" fill="#e9d5ff">▋</tspan></text>
-<text x="880" y="24" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10" fill="#6b7280" text-anchor="end">LIVE · 2026-12-10 06:30 UTC</text>
+<text x="880" y="24" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10" fill="#6b7280" text-anchor="end">LIVE · 2026-12-11 08:17 UTC</text>
 <line x1="0" y1="38" x2="900" y2="38" stroke="#7c3aed" stroke-opacity=".35"/>
 <text x="26" y="60" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="11" fill="#c4b5fd">▸ IoT SENSOR MESH <tspan fill="#6b7280">· 1 node = 1 day · glow = commits</tspan></text>
 <circle cx="30" cy="78" r="2.2" fill="#1e1b3a"><title>2025-12-07: 0</title></circle>
@@ -421,6 +421,7 @@
 <circle cx="550" cy="98" r="2.2" fill="#1e1b3a"><title>2026-12-08: 0</title></circle>
 <circle cx="550" cy="108" r="2.2" fill="#1e1b3a"><title>2026-12-09: 0</title></circle>
 <circle cx="550" cy="118" r="2.2" fill="#1e1b3a"><title>2026-12-10: 0</title></circle>
+<circle cx="550" cy="128" r="2.2" fill="#1e1b3a"><title>2026-12-11: 0</title></circle>
 <rect class="scan" x="6" y="72" width="20" height="72" fill="url(#scan)"/>
 <path d="M540,128 Q597.5,68 655,182" fill="none" stroke="#8b5cf6" stroke-opacity=".12"/>
 <circle r="2.6" fill="#e9d5ff"><animateMotion dur="2.2s" begin="0.00s" repeatCount="indefinite" path="M540,128 Q597.5,68 655,182"/></circle>
@@ -488,10 +489,10 @@
 <g transform="translate(194,336) scale(0.9)"><g class="mc-breathe"><path d="M14,-2 C22,-2 22,-10 16,-10" fill="none" stroke="#e5e7eb" stroke-width="4" stroke-linecap="round"/><ellipse cx="2" cy="-8" rx="15" ry="8" fill="#e5e7eb"/><path d="M-17.6,-15 L-16.0,-24.6 L-9.6,-17.4 Z" fill="#e5e7eb"/><path d="M1.6000000000000005,-15 L0.0,-24.6 L-6.4,-17.4 Z" fill="#e5e7eb"/><path d="M-16.0,-16.6 L-15.6,-21.4 L-12,-17.4 Z" fill="#f9a8d4"/><path d="M0.0,-16.6 L-0.3999999999999999,-21.4 L-4,-17.4 Z" fill="#f9a8d4"/><circle cx="-8" cy="-11" r="7" fill="#e5e7eb"/><path d="M-12,-11 q1.5,1.5 3,0 M-7,-11 q1.5,1.5 3,0" fill="none" stroke="#f9fafb" stroke-width="1" stroke-linecap="round"/></g><text class="mc-z" x="-6" y="-20" font-family="monospace" font-size="8" font-weight="700" fill="#c4b5fd">z</text></g>
 <text x="655" y="120" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="8" fill="#9ca3af" text-anchor="middle">sec-cat on duty</text>
 <rect x="692" y="46" width="188" height="250" rx="8" fill="#000" fill-opacity=".35" stroke="#7c3aed" stroke-opacity=".3"/>
-<text class="log" style="animation-delay:0.0s" x="700" y="58" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10.5"><tspan fill="#a78bfa">[INFO]</tspan><tspan fill="#d1d5db"> 369 nodes online</tspan></text>
+<text class="log" style="animation-delay:0.0s" x="700" y="58" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10.5"><tspan fill="#a78bfa">[INFO]</tspan><tspan fill="#d1d5db"> 370 nodes online</tspan></text>
 <text class="log" style="animation-delay:0.9s" x="700" y="80" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10.5"><tspan fill="#a78bfa">[INFO]</tspan><tspan fill="#d1d5db"> 69 packets / yr</tspan></text>
 <text class="log" style="animation-delay:1.8s" x="700" y="102" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10.5"><tspan fill="#a78bfa">[INFO]</tspan><tspan fill="#d1d5db"> peak 20 @ 08-21</tspan></text>
-<text class="log" style="animation-delay:2.7s" x="700" y="124" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10.5"><tspan fill="#a78bfa">[INFO]</tspan><tspan fill="#d1d5db"> 20 packets / 7d</tspan></text>
+<text class="log" style="animation-delay:2.7s" x="700" y="124" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10.5"><tspan fill="#a78bfa">[INFO]</tspan><tspan fill="#d1d5db"> 0 packets / 7d</tspan></text>
 <text class="log" style="animation-delay:3.6s" x="700" y="146" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10.5"><tspan fill="#f59e0b">[WARN]</tspan><tspan fill="#d1d5db"> SYN flood inbound</tspan></text>
 <text class="log" style="animation-delay:4.5s" x="700" y="168" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10.5"><tspan fill="#f59e0b">[WARN]</tspan><tspan fill="#d1d5db"> rate 9.8k pkt/s</tspan></text>
 <text class="log" style="animation-delay:5.4s" x="700" y="190" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10.5"><tspan fill="#ef4444">[DROP]</tspan><tspan fill="#d1d5db"> 203.0.113.0/24</tspan></text>
