@@ -16,10 +16,10 @@
 </p>
 
 <p align="center">
-  <img src="./assets/generated/cat-lab.svg" width="100%" alt="Cat's IoT lab: LEDs show my commits from the last 7 days" />
+  <img src="./assets/generated/cat-lab.svg?v=slate" width="100%" alt="Cat's IoT lab: LEDs show my commits from the last 7 days" />
 </p>
 
-<p align="center"><img src="./assets/batik-divider.svg" width="100%" alt="kawung batik divider" /></p>
+<p align="center"><img src="./assets/batik-divider.svg?v=slate" width="100%" alt="kawung batik divider" /></p>
 
 <!-- ===================== ABOUT ===================== -->
 ## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> About Me
@@ -52,7 +52,7 @@
 - 🛡️ **Komdigi** cybersecurity certified
 - ⚡ Tinkering with **ESP32** — MPU6050, DHT11, LDR, servo, ESP-NOW
 
-<p align="center"><img src="./assets/batik-divider.svg" width="100%" alt="kawung batik divider" /></p>
+<p align="center"><img src="./assets/batik-divider.svg?v=slate" width="100%" alt="kawung batik divider" /></p>
 
 <!-- ===================== TECH ===================== -->
 ## <img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="28"> Tech Arsenal
@@ -63,7 +63,7 @@
   <img src="https://skillicons.dev/icons?i=linux,arduino,git,github,figma,vscode&perline=6" />
 </p>
 
-<p align="center"><img src="./assets/batik-divider.svg" width="100%" alt="kawung batik divider" /></p>
+<p align="center"><img src="./assets/batik-divider.svg?v=slate" width="100%" alt="kawung batik divider" /></p>
 
 <!-- ===================== PROJECTS ===================== -->
 ## 🚀 Featured Projects
@@ -79,18 +79,18 @@
 | 🎨 **Batikara** | Batik web platform | ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) | [View →](https://github.com/Celcouzz/Project-web-Batikara) |
 | 🖥️ **Computer Graphics** | Computer graphics course project | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | [View →](https://github.com/Celcouzz/Tugas-Project-Grafika-Komputer) |
 
-<p align="center"><img src="./assets/batik-divider.svg" width="100%" alt="kawung batik divider" /></p>
+<p align="center"><img src="./assets/batik-divider.svg?v=slate" width="100%" alt="kawung batik divider" /></p>
 
 <!-- ===================== IDS MONITOR ===================== -->
 ## 🛡️ Live IDS Monitor
 
 <p align="center">
-  <img src="./assets/generated/ids-monitor.svg" width="100%" alt="IoT-IDS monitor built from my GitHub contributions" />
+  <img src="./assets/generated/ids-monitor.svg?v=slate" width="100%" alt="IoT-IDS monitor built from my GitHub contributions" />
 </p>
 
 <p align="center"><sub>Every dot is a day of my GitHub activity, drawn as an IoT sensor node. Commits travel to the IDS gateway while a simulated DDoS gets dropped at the firewall — a nod to my thesis on DDoS detection in IoT networks. Regenerated daily by <a href="./scripts/generate.py">my own script</a>.</sub></p>
 
-<p align="center"><img src="./assets/cat-walk.svg" width="100%" alt="walking cat" /></p>
+<p align="center"><img src="./assets/cat-walk.svg?v=slate" width="100%" alt="walking cat" /></p>
 
 <!-- ===================== CONNECT ===================== -->
 ## 🤝 Connect With Me
@@ -107,7 +107,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/cat-sleep.svg" width="260" alt="sleeping cat" /><br/>
+  <img src="./assets/cat-sleep.svg?v=slate" width="260" alt="sleeping cat" /><br/>
   <sub><i>Thanks for stopping by! The cat is napping, but the code never sleeps.</i></sub>
 </p>
 
