@@ -1,17 +1,17 @@
 <!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=230&section=header&text=Celvin%20Saputra&fontSize=64&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Software%20Engineer%20%E2%80%A2%20Data%20Enthusiast%20%E2%80%A2%20Network%20Security&descAlignY=56&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e2d3d,100:161b22&height=230&section=header&text=Celvin%20Saputra&fontSize=64&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Software%20Engineer%20%E2%80%A2%20Data%20Enthusiast%20%E2%80%A2%20Network%20Security&descAlignY=56&descSize=18" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://github.com/Celcouzz">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=700&color=A78BFA&center=true&vCenter=true&repeat=true&width=650&height=50&lines=%3E+Hi+there!+I'm+Celvin+%F0%9F%91%8B;%3E+Informatics+Engineering+%40+UMM+%F0%9F%8E%93;%3E+Flutter+%E2%80%A2+React+%E2%80%A2+Python+%E2%80%A2+TypeScript;%3E+Building+IoT+things+with+ESP32+%E2%9A%A1;%3E+Hunting+DDoS+attacks+on+IoT+networks+%F0%9F%9B%A1%EF%B8%8F" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=700&color=7aa2c8&center=true&vCenter=true&repeat=true&width=650&height=50&lines=%3E+Hi+there!+I'm+Celvin+%F0%9F%91%8B;%3E+Informatics+Engineering+%40+UMM+%F0%9F%8E%93;%3E+Flutter+%E2%80%A2+React+%E2%80%A2+Python+%E2%80%A2+TypeScript;%3E+Building+IoT+things+with+ESP32+%E2%9A%A1;%3E+Hunting+DDoS+attacks+on+IoT+networks+%F0%9F%9B%A1%EF%B8%8F" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Celcouzz&label=PROFILE%20VIEWS&color=7c3aed&style=for-the-badge" />
-  <img src="https://img.shields.io/github/followers/Celcouzz?label=FOLLOWERS&style=for-the-badge&color=302b63&logo=github" />
+  <img src="https://komarev.com/ghpvc/?username=Celcouzz&label=PROFILE%20VIEWS&color=3b6e99&style=for-the-badge" />
+  <img src="https://img.shields.io/github/followers/Celcouzz?label=FOLLOWERS&style=for-the-badge&color=1e2d3d&logo=github" />
   <img src="https://img.shields.io/github/stars/Celcouzz?label=STARS&style=for-the-badge&color=f59e0b&logo=starship&logoColor=white" />
 </p>
 
@@ -113,5 +113,5 @@
 
 <!-- ===================== FOOTER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=130&section=footer&animation=twinkling" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:161b22,50:1e2d3d,100:0d1117&height=130&section=footer&animation=twinkling" width="100%" />
 </p>
